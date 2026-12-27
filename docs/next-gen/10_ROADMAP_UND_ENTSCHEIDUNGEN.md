@@ -1,15 +1,18 @@
 # 10 · Fahrplan und offene Entscheidungen
 
-**Stand:** 27. Dezember 2026, Phase 0. Ein Vorschlag. Jede Phase startet erst mit deiner Freigabe.
+**Stand:** 27. Dezember 2026, Phase 1. Ein Vorschlag. Jede Phase startet erst mit deiner Freigabe.
+**[I]** heißt: offizielle Seite, über den Suchindex gelesen.
 
 ## 1. So arbeiten wir
 
 1. **Eine Phase nach der anderen.** Jede endet mit einem kurzen Bericht und deinem Ja oder Nein.
-2. **Kleine Stücke, die du ausprobieren kannst.** Keine monatelange Baustelle ohne sichtbares Ergebnis.
+2. **Kleine Stücke, die du ausprobieren kannst.** Keine lange Baustelle ohne sichtbares Ergebnis.
 3. **Aufgeteilt nach Stärken.** Claude Code baut und testet automatisch. Du probierst auf deinen
    echten Geräten und entscheidest.
 4. **Ein Ja gilt für genau eine Sache.** Freigabe für Phase 4 heißt nicht Freigabe für deine echte
    Datenbank.
+5. **Erst gleich, dann anders.** Bis Phase 5 fertig ist, bauen wir die Vorlage. Änderungswünsche sammeln
+   wir und setzen sie danach einzeln um. Etwas, das dich beim Bauen stört, sagst du trotzdem sofort.
 
 Zeitangaben fehlen hier mit Absicht. Ich habe keine Messwerte, auf die ich sie stützen könnte. Das
 Tempo hängt an deinen Freigaben und am Versuch in Phase 3.
@@ -18,12 +21,12 @@ Tempo hängt an deinen Freigaben und am Versuch in Phase 3.
 
 | Phase | Danach hast du | Vorher brauche ich | Kosten |
 |---|---|---|---|
-| **0** Research | diese Dokumente | – | 0 |
-| **1** Produkt | verbindliche Beschreibung und einfache Skizzen | Freigabe, Antworten auf E1 bis E3 | 0 |
-| **2** Marke und Design | mehrere Richtungen und acht Hauptansichten auf allen Geräten | Freigabe. Am Ende wählst du | 0 |
+| **0** Research | Bestand, Vergleich, Technikvorschlag | – | 0, **fertig** |
+| **1** Produkt | die [Produktspezifikation](09_PRODUKTSPEZIFIKATION.md) und die private Bildschirm-Vorlage | – | 0, **fertig, wartet auf deine Freigabe** |
+| **2** Vorschau | eine klickbare Vorschau mit erfundenen Daten, zuerst am Mac, dann iPhone und iPad | Freigabe, privates Repository, Aufnahmen | 0 |
 | **3** Technik | Bauplan und ein erprobter Abgleich auf deinen Geräten | Freigabe, dazu ein eigenes Ja für den Versuch | 0 |
-| **4** Fundament | eine leere, aber echte App auf iPhone und im Web, mit Anmeldung und Abgleich | Freigabe, neues Repository | 0 |
-| **5** Kern | die benutzbare App: Heute, Aufgaben, Kalender, Erinnerungen, Assistent | Freigabe je Abschnitt, OpenAI-Konto | KI-Tests, wenige USD. Vor der Probewoche Apple, 99 USD im Jahr |
+| **4** Fundament | eine leere, aber echte App auf iPhone und im Web, mit Anmeldung und Abgleich | Freigabe | 0 |
+| **5** Kern | die benutzbare App: Heute, Aufgaben, Kalender, Erinnerungen, Assistent. Danach testen Freunde | Freigabe je Abschnitt, OpenAI-Konto | KI-Tests, wenige USD. Vor der Probewoche Apple, 99 USD im Jahr |
 | **6** Leben | alle Module | Freigabe je Modul | KI-Nutzung |
 | **7** Apple | Widgets, Siri, Kalender, Health, Mac-Hülle | Freigabe je Funktion | nichts Neues |
 | **8** Umzug | deine echten Daten in der neuen App, die alte als Rückfall | Freigabe je Bereich | Supabase Pro 25 USD im Monat |
@@ -34,24 +37,29 @@ Woher die Beträge kommen, steht in [04, Abschnitt 8](04_ARCHITEKTUR.md).
 
 ### Phase 1: Produktspezifikation
 
-Aus dem [Produktentwurf](09_PRD_ENTWURF.md) wird die verbindliche Fassung. Wir klären jedes Formular,
-Wiederholungen, die Regeln für den nächsten Schritt und zeichnen einfache Skizzen.
+Die verbindliche Beschreibung aller Funktionen, dazu die ausgemessene Bildschirm-Vorlage.
 **Abgenommen,** wenn du für jede Funktion sagen kannst: Ja, so will ich das.
 
-### Phase 2: Marke und Design
+### Phase 2: Klickbare Vorschau
 
-Richtungen für Name, Icon, Logo, Farbe, Schrift, dunkel und hell. Ausgearbeitet werden Heute, Assistent,
-Aufgaben, Gewohnheiten, Ziele, Kalender, Tagebuch und Bibliothek, jeweils für iPhone, iPad, Desktop und
-Duo in beiden Zuständen. Mit erfundenen Daten, zum Durchklicken, wo es hilft.
-**Abgenommen,** wenn du eine Richtung gewählt hast. Vorher wird nichts als Designsystem festgelegt.
+Diese Phase wird kürzer als geplant. Richtungen für Farbe, Schrift und Icon entfallen, weil die Vorlage sie
+vorgibt.
+
+1. Privates Repository anlegen. Vorlage, Aufnahmen und Messwerte ziehen dorthin um.
+2. Die zwölf bekannten Bildschirme am Mac klickbar nachbauen, mit erfundenen Daten.
+3. Deine Aufnahmen von iPhone und iPad ausmessen und dort ebenso nachbauen.
+4. Die Zusätze aus [09, Abschnitt 5](09_PRODUKTSPEZIFIKATION.md) als Bild zeigen, bevor sie gebaut werden.
+
+Die Vorschau ist noch nicht die App: Sie speichert nichts und kennt keine KI. Farben, Maße, Symbole und Texte
+werden aber unverändert übernommen.
+**Abgenommen,** wenn du sie auf Mac, iPhone und iPad durchgeklickt hast und sagst, dass es passt.
 
 ### Phase 3: Technische Spezifikation
 
 Versionen, Web- und Mac-Weg, Datenbanken, Anmeldung, Datenmodell, KI-Funktion, Tests, Hosting.
 
-**Dazu ein kleiner Versuch zum Abgleich.** Er ist der einzige Code vor Phase 4: ein Wegwerf-Projekt
-außerhalb dieses Repositorys, mit erfundenen Daten in einer eigenen Testdatenbank. Dafür frage ich
-dich extra.
+**Dazu ein kleiner Versuch zum Abgleich:** ein Wegwerf-Projekt außerhalb dieses Repositorys, mit erfundenen
+Daten in einer eigenen Testdatenbank. Dafür frage ich dich extra.
 
 | Ausgang | Folge |
 |---|---|
@@ -65,22 +73,23 @@ doppelt senden · App hart beenden · offline neu starten · fremdes Konto sieht
 
 ### Phase 4: Fundament
 
-Neues Repository, App-Grundgerüst, Farben und Abstände zentral, Navigation, Anmeldung, lokale
-Speicherung, Abgleich, verständliche Fehler, automatische Tests.
+App-Grundgerüst, Farben und Abstände zentral, Navigation, Anmeldung, lokale Speicherung, Abgleich,
+verständliche Fehler, automatische Tests.
 **Abgenommen,** wenn ein offline am iPhone angelegter Testeintrag im Web erscheint, genau einmal.
 
-### Phase 5: Kern, in acht Abschnitten
+### Phase 5: Kern, in neun Abschnitten
 
 | Abschnitt | Danach kannst du | Geprüft durch |
 |---|---|---|
 | 5.1 Erfassen | Aufgaben anlegen, abhaken, löschen, zurückholen, auch ohne Netz | Abläufe offline und auf zwei Geräten |
-| 5.2 Heute | Zeitachse, Jederzeit, Liegen geblieben, nächster Schritt | 10 Beispieltage, Bilder aller Größen |
-| 5.3 Planen | geplant und fällig, Wiederholung, Projekt, Woche | Tests für Datum und Wiederholung |
-| 5.4 Kalender | Tag, Woche, Monat, farbige Kalender, Feiertage | Zeitumstellung, Ziehen mit Maus und Finger |
+| 5.2 Heute | Zeitplan, Jederzeit, Tagesleiste, Filter, Überfälliges | 10 Beispieltage, Bildvergleich mit der Vorlage |
+| 5.3 Planen | geplant und fällig, Wiederholung, Projekt | Tests für Datum und Wiederholung |
+| 5.4 Kalender | Monat, Woche, Tag, farbige Kalender, Feiertage | Zeitumstellung, Ziehen mit Maus und Finger |
 | 5.5 Erinnerungen | pünktliche Mitteilungen am iPhone | 20 Testerinnerungen auf deinem Gerät |
-| 5.6 Schnelleingabe | ein Satz, mehrere Karten, einzeln freigeben | Testreihe mit 60 Beispielen |
+| 5.6 Schnelleingabe | ein Satz, mehrere Karten, genehmigen | Testreihe mit 60 Beispielen |
 | 5.7 Assistent | fragen, nachbessern, Woche planen | Folgekorrekturen, Kostenbremse, Ausfall |
 | 5.8 Probewoche | eine Woche echter Alltag, neben dem alten Dashboard | deine Liste, was gestört hat |
+| 5.9 Freunde testen | andere probieren die App auf Einladung | alle Punkte aus [06, Abschnitt 7](06_SICHERHEIT_DATENSCHUTZ.md) |
 
 Jeder Abschnitt geht einmal ganz durch: Oberfläche, Regeln, Datenbank, Abgleich, Tests. Für die
 Probewoche wird der neue Bereich in deinem echten Supabase-Projekt angelegt. Vorher gibt es ein Backup
@@ -89,9 +98,9 @@ und eine eigene Freigabe.
 ### Phase 6: Leben
 
 Vorgeschlagene Reihenfolge, du kannst tauschen: Gewohnheiten · Ziele mit deinen Schritten · Medizin und
-Supplements · Notizen und Tagebuch · Fokus · Projektseiten und Listen · Bibliothek · Wochenrückblick.
-**Abgenommen** wird jedes Modul für sich, mit den Bedingungen aus dem
-[Produktentwurf](09_PRD_ENTWURF.md).
+Supplements · Notizen und Tagebuch · Pomodoro · Projekte und Listen · Bibliothek · Wochenrückblick.
+**Abgenommen** wird jedes Modul für sich, mit den Bedingungen aus der
+[Produktspezifikation](09_PRODUKTSPEZIFIKATION.md).
 
 ### Phase 7: Apple
 
@@ -115,8 +124,9 @@ Tastenkürzel aus jeder App. Jede Funktion ist einzeln verzichtbar. Einfache Mit
 | **Regeln** | Datum, Wiederholung, Gewohnheiten, Zielfortschritt, Prüfung der KI-Vorschläge, Konflikte | automatisch bei jeder Änderung |
 | **Zusammenspiel** | Datenbank, Anmeldung, Zugriffsregeln, Umzug, KI-Funktionen, Freigabe, Abgleich | automatisch, nur gegen die Testdatenbank |
 | **Abläufe** | alle 16 Abläufe aus Abschnitt 26 deines Auftrags | automatisch im Browser, am iPhone mit Checkliste |
+| **Gleich wie die Vorlage** | jeder bekannte Bildschirm, Stelle für Stelle | automatischer Bildvergleich, Grenzen in [09, Abschnitt 15](09_PRODUKTSPEZIFIKATION.md) |
 | **Geräte** | Web, Mac, iPhone, iPad, Duo zu und auf | Fenstergrößen automatisch, echte Geräte durch dich |
-| **Duo** | zu, offen hochkant, offen quer. Mit Tastatur, offenem Eingabeblatt, langen Titeln, großer Schrift. Falten beim Schreiben und im Chat | simuliert bei jeder Änderung, echt vor jeder Abnahme, wenn du eins hast |
+| **Duo** | zu, offen hochkant, offen quer. Mit Tastatur, offenem Eingabeblatt, langen Titeln, großer Schrift. Falten beim Schreiben und im Chat | simuliert bei jeder Änderung, dazu Apples Simulator auf deinem Mac |
 | **Aussehen** | dunkel, hell, große Schrift, lange Titel, viele Einträge | Bilder, die wir gemeinsam ansehen |
 | **KI** | 60 Beispiele, dazu Kosten und Wartezeit | vor dem Start und bei jedem Modellwechsel |
 
@@ -128,37 +138,94 @@ Checklisten. Ein roter Test wird nicht abgeschaltet, sondern geklärt.
 
 | Dienst | Regel |
 |---|---|
-| **Dieses Repository** | bleibt, wie es ist. Die Live-Seite auf GitHub Pages wird nicht angefasst |
-| **Neues Repository** | ab Phase 4, privat. Jede Änderung auf eigenem Branch, als Pull Request mit Bildern und Testergebnis. In den Hauptzweig nur nach deinem Ja |
+| **Dieses Repository** | bleibt, wie es ist, und ist öffentlich. Die Live-Seite auf GitHub Pages wird nicht angefasst |
+| **Neues Repository** | **schon ab Phase 2,** privat. Dort liegen Vorlage, Aufnahmen und später der Code. Jede Änderung auf eigenem Branch, als Pull Request mit Bildern und Testergebnis. In den Hauptzweig nur nach deinem Ja |
 | **Vercel** | ab Phase 4 für Vorschauen, nur mit Testdaten. Öffentliche Version erst nach Freigabe. Ersetzt Supabase nicht |
 | **Supabase** | zwei Orte: Test und echt. Änderungen am Aufbau liegen als Dateien im Repository, laufen zuerst im Test, dann nach Backup und Freigabe im echten Projekt |
 | **Schlüssel** | nur in den Geheimnisspeichern der Dienste. Automatische Suche nach Schlüsseln vor jedem Commit |
 
-## 6. Offene Entscheidungen
+## 6. Freunde testen und Veröffentlichung
 
-### Zum Start von Phase 1
+| Weg | Was Freunde tun | Was du brauchst | Prüft Apple vorher? | Grenze |
+|---|---|---|---|---|
+| **Web-App** | Link öffnen, am iPhone auf den Home-Bildschirm legen | nichts | nein | keine Widgets, Mitteilungen eingeschränkt |
+| **Direkte Installation** am iPhone, „Ad hoc“ | Gerät einmal registrieren, Entwicklermodus einschalten | Apple Developer Program, 99 USD im Jahr | nein **[I]** | 100 Geräte je Geräteart und Jahr. Jedes neue Gerät braucht eine neue Fassung der App **[I]** |
+| **TestFlight, intern** | App TestFlight laden, Einladung annehmen | ebenso | nein **[I]** | Jede Person bekommt eine Rolle in deinem Entwicklerkonto. Beim Einzelkonto bis zu 50 **[I]** |
+| **TestFlight, extern** | App TestFlight laden, Link öffnen | ebenso | **ja,** die erste Fassung nach den Regeln des App Store **[I]** | bis 10.000 Personen, jede Fassung läuft 90 Tage **[I]** |
+
+**Mein Vorschlag:** Freunde beginnen mit der Web-App, sobald der Kern steht. Das kostet nichts und braucht
+weder ein Apple-Konto noch eine Prüfung. Wer am iPhone richtig testen soll, bekommt später die direkte
+Installation.
+
+**Was nicht geht, solange die App der Vorlage gleicht:** Apple verlangt im App Store eigenständige Apps und
+lehnt Nachahmungen ab, bei denen nur wenig geändert wurde **[I]**. Externe TestFlight-Tests laufen durch
+dieselbe Prüfung. Für dich und einen kleinen Kreis ist das kein Hindernis. Vor einer Veröffentlichung
+brauchen Aussehen und Texte aber eine eigene Fassung. Das ist eine Einschätzung, keine Rechtsberatung.
+
+Quellen, abgerufen am 27.12.2026: Apple zu
+[TestFlight](https://developer.apple.com/help/app-store-connect/test-a-beta-version/testflight-overview),
+[internen Testern](https://developer.apple.com/help/app-store-connect/test-a-beta-version/add-internal-testers),
+[registrierten Geräten](https://developer.apple.com/help/account/register-devices/devices-overview) und
+[Eigenständigkeit, Regel 4.1](https://developer.apple.com/help/app-review/guideline-reference/4-1-prevent-copycat-rejection)
+· Expo zur [direkten Verteilung](https://docs.expo.dev/build/internal-distribution/).
+
+## 7. Aufnahmen, die noch fehlen
+
+Was nicht aufgenommen ist, wird nicht erfunden. Diese Ansichten des Vorbilds brauche ich:
+
+| Nr. | Ansicht | Warum |
+|---|---|---|
+| 1 | **iPhone:** Heute, Aufgaben, Assistent, Leben, ein Formular, eine Detailseite | bisher keine einzige Handy-Ansicht |
+| 2 | **iPad,** hoch und quer: dieselben Seiten | wie Nr. 1 |
+| 3 | **Aufgaben,** leer und gefüllt | Hauptseite, nie aufgenommen |
+| 4 | **Erinnerungen** und **Pomodoro** | nur als Kachel bekannt |
+| 5 | **Formulare** für Termin, Erinnerung, Notiz, Medikament, Ziel | nur Gewohnheit und Bibliothek bekannt |
+| 6 | **Helles Design** | Farben unbekannt |
+| 7 | ein **schmaleres Browserfenster** am Mac | zeigt, wie sich alles anpasst |
+| 8 | auf „Heute“ **einen Satz eingeben** und genehmigen | zeigt, wo die Antwort erscheint |
+
+**Am schnellsten geht es so:** je eine Bildschirmaufnahme am iPhone und am iPad, in der du langsam durch alles
+gehst. Dann sehe ich auch die Bewegungen. Nimm nur Testeinträge auf, nichts Privates.
+
+Einstellungen, Tastaturkurzbefehle, „Entdecken“, die „⋯“-Menüs, Verläufe, Widgets und einzelne Detailseiten
+genügen später.
+
+**Ohne die Aufnahmen** kann ich trotzdem anfangen: Die zwölf Bildschirme am Mac sind vollständig genug.
+
+## 8. Entscheidungen
+
+### Durch deine Antworten geklärt
+
+| Nr. | Frage | Antwort |
+|---|---|---|
+| **E1** | Nur für dich, oder auch für andere? | zuerst für dich, danach testen Freunde und Bekannte |
+| **E2** | Welche Geräte? | iPhone, iPad, Mac mit Xcode. iPhone Duo nur im Simulator |
+| **E3** | Dokumente „Neue Engineering Standards“ und „Neue Migration Roadmap“ | kennst du nicht. Es gelten die Regeln aus deinem Auftrag, der Punkt ist geschlossen |
+| **E5** | Name, Icon, Designrichtung | genau wie die Vorlage. Vorerst Name, Logo und App-Symbol von Dali's Dashboard, Titelschrift aus meinem Entwurf |
+
+### Als Nächstes
 
 | Nr. | Frage | Mein Vorschlag | Warum es zählt |
 |---|---|---|---|
-| **E1** | Nur für dich, oder später auch für andere? | nur für dich | betrifft Name, Datenschutz und App Store |
-| **E2** | Welche Geräte hast du? iPhone, iPhone Duo, iPad, Mac. Ist auf dem Mac Platz für Xcode, Apples Bauprogramm? | – | entscheidet, wie die App aufs iPhone kommt und wer das Falten testet. Früher D4 |
-| **E3** | Gibt es die Dokumente „Neue Engineering Standards“ und „Neue Migration Roadmap“? | wenn ja, bitte schicken | ich habe sie nicht gefunden. Nötig bis Phase 3 |
+| **E7** | Neues Repository, privat? | **ja, jetzt schon** | Vorlage, Aufnahmen und Vorschau gehören nicht in dieses öffentliche Repository |
 
 ### Später
 
 | Nr. | Frage | Mein Vorschlag | Wann |
 |---|---|---|---|
-| **E4** | Welche Module zuerst nach dem Kern? | Gewohnheiten, Ziele, Medizin | in Phase 1 |
-| **E5** | Name, Icon, Designrichtung | Lotse, die Linie, Schwarz mit Minze. Früher D5 | in Phase 2 |
+| **E4** | Welche Module zuerst nach dem Kern? | Gewohnheiten, Ziele, Medizin | vor Phase 6 |
 | **E6** | Eigenes Testprojekt bei Supabase anlegen? | ja, kostenlos | vor dem Versuch in Phase 3 |
-| **E7** | Neues Repository, privat? | ja | vor Phase 4 |
 | **D1** | Wo läuft die Web-App? | Vercel, kostenlos für private Nutzung | vor Phase 4 |
 | **D7** | Wie meldest du dich an? | Link oder sechsstelliger Code per E-Mail | vor Phase 4 |
-| **E8** | KI: eigenes OpenAI-Konto und Obergrenze | 10 EUR im Monat | vor 5.6 |
+| **E8** | KI: eigenes OpenAI-Konto und Obergrenze | 10 EUR im Monat für dich, 2 EUR je Testperson | vor 5.6 |
 | **E9** | Apple Developer Program, 99 USD im Jahr | ja, sobald die App dauerhaft aufs iPhone soll. Ohne läuft sie je Installation 7 Tage | vor 5.8 |
+| **E12** | Wo liegen die Daten der Testpersonen? | im zweiten Supabase-Projekt, nicht neben deinen. Automatische Tests bekommen dann eine eigene Wegwerf-Datenbank | in Phase 3 |
+| **E13** | Wie viele Freunde, und auf welchem Weg? | drei bis fünf, zuerst mit der Web-App | vor 5.9 |
 | **E10** | KI-Zugriff auf Tagebuch und Gesundheit | aus | in Phase 6 |
 | **E11** | Supabase Pro mit täglicher Sicherung | ja, 25 USD im Monat | vor Phase 8 |
 | **D8** bis **D11** | alte Kalendereinträge, Listen, Maße, Fokus-Verlauf | siehe [07, Abschnitt 10](07_DATENMIGRATION.md) | vor Phase 8 |
+
+Reine Produktfragen **P1** bis **P6** stehen in [09, Abschnitt 17](09_PRODUKTSPEZIFIKATION.md).
 
 ### Durch deinen Auftrag schon beantwortet
 
@@ -176,7 +243,7 @@ Checklisten. Ein roter Test wird nicht abgeschaltet, sondern geklärt.
 | Reparierter Test auf `claude/stabilize-swipe-e2e` | bei Gelegenheit übernehmen, ändert nichts an der App |
 | Dokumente vom November auf `lifeos/phase-0-audit` | können dort bleiben |
 
-## 7. Änderungen an den Entscheidungen vom November
+## 9. Änderungen an den Entscheidungen vom November
 
 Grundlage ist [ARCHITECTURE_DECISIONS.md](../ARCHITECTURE_DECISIONS.md). Endgültig wird alles erst in
 Phase 3.
@@ -187,18 +254,20 @@ Phase 3.
 | ADR-004 | eigenes, neues Supabase-Projekt | bestehendes Projekt, neuer Bereich, Test getrennt | dein Auftrag |
 | ADR-008 | Hosting offen | Vercel ab Phase 4 | dein Auftrag |
 | ADR-010 | Kosten von PowerSync offen | nur wichtig, falls PowerSync nötig wird | folgt aus ADR-003 |
-| ADR-014 | Richtung A, B oder C | Schwarz wie A, Minze und Titelschrift aus B | dein Auftrag, Wahl in Phase 2 |
+| ADR-014 | Richtung A, B oder C | keine davon: die Bildschirm-Vorlage, nur die Titelschrift aus B | deine Antwort vom 27. Dezember |
 
 Alle anderen gelten weiter, allen voran: parallel bauen, feste Kennungen, Backup vor jeder Migration.
 
-## 8. Die größten Risiken
+## 10. Die größten Risiken
 
 | Risiko | Was wir dagegen tun |
 |---|---|
 | **Zu viel auf einmal.** Elf Module und fünf Plattformen | der Kern zuerst, danach Modul für Modul. Nach 5.8 ist die App auch ohne den Rest brauchbar |
-| **Der Abgleich** verliert oder verdoppelt Einträge | Versuch vor dem Bau, Papierkorb, sichtbarer Ausgangskorb |
-| **Falsche KI-Vorschläge** zerstören Vertrauen | einzelne Freigabe, Prüfung im Code, Testreihe |
+| **Fehlende Ansichten,** vor allem iPhone und iPad | Aufnahmen aus Abschnitt 7. Bis dahin beginnt die Vorschau am Mac |
+| **Zu nah am Vorbild für eine Veröffentlichung** | privates Repository, kleiner Testkreis, vor dem App Store eine eigene Fassung |
+| **Der Abgleich** verliert oder verdoppelt Einträge | Versuch vor dem Bau, Papierkorb, sichtbarer Stand |
+| **Falsche KI-Vorschläge** zerstören Vertrauen | Genehmigung vor dem Speichern, Prüfung im Code, Testreihe |
+| **Daten anderer Menschen** beim Testen | eigene Konten, getrennte Datenbank, Medizin und Tagebuch zu Beginn aus |
 | **Datenverlust,** heute ohne automatische Sicherung | Export jetzt, Backup vor jedem Schritt |
-| **iPhone-Bau** hängt an Mac oder Dienst | E2 früh klären |
 | **Laufende Kosten,** etwa 36 bis 46 USD im Monat | jede Stufe einzeln, Obergrenze bei der KI |
 | **Neue Technik im Umbruch** | nur stabile Versionen, Wechsel als eigener Schritt |

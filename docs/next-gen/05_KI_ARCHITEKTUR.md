@@ -1,6 +1,6 @@
 # 05 · KI-Architektur
 
-**Stand:** 27. Dezember 2026, Phase 0. Konzept, noch nichts gebaut.
+**Stand:** 27. Dezember 2026, Phase 1. Konzept, noch nichts gebaut.
 **[G]** geprüft · **[I]** offizielle Seite, über den Suchindex gelesen · **[V]** Vorschlag · **[A]** Annahme.
 
 ## 1. Der Grundsatz
@@ -23,7 +23,7 @@ freigeben, und die schreibenden davon erzeugen ausschließlich **Vorschläge**.
       3  fragt das Modell und erhält streng geformte Vorschläge
       4  prüft jeden Vorschlag selbst: Datum, Dubletten, Belegstelle im Text
       ▼
- Vorschlagskarten in der App: übernehmen · ändern · verwerfen
+ Vorschlagskarten in der App: ändern · herausnehmen · genehmigen
       │ nur bestätigte
       ▼
  Server führt aus, einmalig und mit deinen Rechten
@@ -52,8 +52,9 @@ Zwei Betriebsarten halten es schnell und günstig **[V]**:
 
 **Feste Regeln [V]**
 
-1. **Einzeln.** Jede Karte hat eigene Knöpfe. „Alle übernehmen“ gibt es nur, wenn keine Karte
-   unklar ist und nichts gelöscht oder an Medikamenten geändert wird.
+1. **Einzeln.** Jede Karte lässt sich vorher ändern oder herausnehmen. „Genehmigen“ gilt für alle Karten,
+   die übrig sind. Eine unklare Karte bleibt offen, bis die Frage beantwortet ist. Wird etwas gelöscht
+   oder an Medikamenten geändert, fragt ein eigenes Fenster noch einmal nach.
 2. **Du genehmigst genau das, was du siehst.** Ändert sich ein Vorschlag nach der Anzeige, gilt die
    alte Freigabe nicht mehr.
 3. **Kein doppeltes Speichern.** Die Kennung des neuen Eintrags steht schon im Vorschlag. Zweimal
@@ -136,8 +137,9 @@ Annahme je Aufruf: Eingabe 4.000 Token hinein, 800 heraus · Frage 10.000 hinein
 Wochenplanung 25.000 hinein, 5.000 heraus. Lange Denkschritte können die Ausgabe deutlich erhöhen.
 
 **Kostenbremse, Pflicht [V]:** Zähler je Tag und Monat auf dem Server, Obergrenze zum Start 10 EUR im
-Monat, danach verständlicher Hinweis statt weiterer Aufrufe. Schnelleingaben landen dann unverändert
-in der Inbox.
+Monat, danach verständlicher Hinweis statt weiterer Aufrufe. Deine Nachricht bleibt dann im Gespräch stehen
+und geht nicht verloren. Für Testpersonen gilt eine eigene, kleinere Grenze je Person. Vorschlag: 2 EUR im
+Monat.
 
 ## 8. Technischer Ort
 
@@ -149,7 +151,8 @@ in der Inbox.
   Sehr lange Planungen laufen im Hintergrund.
 - `store: false`, damit OpenAI die Antworten nicht zusätzlich als Verlauf ablegt. Voreingestellt
   wäre eine Speicherung von mindestens 30 Tagen **[G]**.
-- **Ohne KI bleibt die App voll nutzbar.** Fällt der Anbieter aus, geht dein Text in die Inbox.
+- **Ohne KI bleibt die App voll nutzbar.** Fällt der Anbieter aus, bleibt dein Text im Gespräch stehen, bis du
+  ihn noch einmal sendest.
 
 ## 9. Gedächtnis
 

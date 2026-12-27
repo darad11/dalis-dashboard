@@ -1,6 +1,6 @@
 # 01 · Projektstatus und Bestandsaufnahme
 
-**Stand:** 27. Dezember 2026, Phase 0. Kennzeichen wie im [Abschlussbericht](README.md):
+**Stand:** 27. Dezember 2026, Phase 0, zwei Zeilen in Phase 1 angepasst. Kennzeichen wie im [Abschlussbericht](README.md):
 **[G]** geprüft, **[Q]** aus einer Quelle übernommen, **[A]** Annahme, **[V]** Vorschlag.
 
 ## 1. Projektstatus
@@ -108,8 +108,8 @@ Dein neuer Auftrag hat Vorrang. Wo er älteren Festlegungen widerspricht, gilt F
 | Navigation: Today, Plan, Health, Projects, More | Today, Tasks, AI Assistant, Life | neue Struktur |
 | Mac nur über den Browser | echte Mac-App gewünscht | neu bewertet in [04](04_ARCHITEKTUR.md) |
 | Eigenes, neues Supabase-Projekt | bestehendes Projekt möglichst weiterverwenden | neu bewertet in [04](04_ARCHITEKTUR.md) |
-| Designrichtung A, B oder C noch offen | dunkel, Schwarz und Anthrazit, eine Akzentfarbe | Grundton wie A, Signalfarbe und Titelschrift aus B, siehe [08](08_DESIGN_UND_BRAND.md) |
-| Stabile IDs, ein Aufgabenbestand, Inbox | ebenso | bestätigt, ist das Fundament |
+| Designrichtung A, B oder C noch offen | seit Phase 1: genau wie die Bildschirm-Vorlage | nur die Titelschrift aus B bleibt, siehe [08](08_DESIGN_UND_BRAND.md) |
+| Stabile IDs, ein Aufgabenbestand, Inbox | ebenso, aber ohne eigene Inbox-Seite | bestätigt. Die Inbox wird zu „Aufgaben ohne Tag“, weil die Vorlage keine kennt |
 | Backup v2 als erster Schritt | Backup vor jeder Migration | bestätigt, siehe [07](07_DATENMIGRATION.md) |
 
 ## 7. Technische Risiken im Bestand

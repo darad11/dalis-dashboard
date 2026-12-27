@@ -1,6 +1,6 @@
 # 06 · Sicherheit und Datenschutz
 
-**Stand:** 27. Dezember 2026, Phase 0. Das ist eine technische Einschätzung, keine Rechtsberatung.
+**Stand:** 27. Dezember 2026, Phase 1. Das ist eine technische Einschätzung, keine Rechtsberatung.
 **[G]** geprüft · **[I]** offizielle Seite, über den Suchindex gelesen · **[V]** Vorschlag · **[A]** Annahme.
 
 ## 1. Kurzfassung
@@ -12,6 +12,8 @@
   braucht Zustimmung, Sparsamkeit und eine ehrliche Erklärung.
 - Medikamente, Supplements, Schritte, Stimmung: Das sind **Gesundheitsdaten**. Sie bekommen eine
   eigene, höhere Schutzstufe.
+- **Neu seit Phase 1:** Auch Freunde und Bekannte sollen testen. Damit speicherst du Daten anderer
+  Menschen. Was dafür fertig sein muss, steht in Abschnitt 7.
 
 ## 2. Schutzstufen
 
@@ -69,9 +71,10 @@ welche Bedingungen dafür gelten.
 
 - **Nur für dich privat:** Rein persönliche Nutzung fällt in der Regel unter die Haushaltsausnahme
   der DSGVO **[I]**. Sie wird eng ausgelegt. Die Anbieter bleiben trotzdem gebunden.
-- **Sobald andere mitmachen,** etwa über den App Store, gilt die DSGVO voll. Dann braucht es
-  Datenschutzerklärung, Verträge mit Supabase und OpenAI, Löschkonzept und eine Folgenabschätzung für
-  Gesundheitsdaten **[A]**.
+- **Mit Freunden als Testpersonen:** Ob die Haushaltsausnahme dann noch reicht, ist unsicher, weil du
+  Daten anderer Menschen speicherst **[A]**. Ich plane deshalb so, als gälte die DSGVO voll.
+- **Im App Store für alle** gilt sie sicher voll. Dann braucht es zusätzlich eine rechtliche Prüfung und
+  eine Folgenabschätzung für Gesundheitsdaten **[A]**.
 - **Gesundheitsdaten** (Art. 9 DSGVO) brauchen eine **ausdrückliche** Einwilligung **[I]**. Eine
   allgemeine Zustimmung zur App genügt nicht.
 - **Übermittlung in die USA:** Der EU-Beschluss dazu gilt. Eine Klage dagegen liegt beim
@@ -79,29 +82,48 @@ welche Bedingungen dafür gelten.
   auf Standardvertragsklauseln **[I]**. Das Risiko ist klein, aber nicht null. Deshalb bleibt der
   Anbieter austauschbar.
 
-## 7. Bedrohungen und Gegenmaßnahmen
+## 7. Freunde und Bekannte testen
+
+| Punkt | Regel **[V]** |
+|---|---|
+| **Zugang** | nur auf Einladung, jeder mit eigenem Konto. Keine offene Registrierung |
+| **Trennung** | Zugriffsregeln je Zeile. Ein automatischer Test versucht, mit Konto A etwas von Konto B zu lesen, und muss scheitern |
+| **Ort** | Vorschlag: im zweiten Supabase-Projekt, nicht neben deinen echten Einträgen. Endgültig in Phase 3 |
+| **Information** | eine Seite in einfacher Sprache: was gespeichert wird, wo, wie lange und wer es technisch sehen könnte |
+| **Wer technisch zugreifen kann** | du als Inhaber der Datenbank. Die App zeigt dir keine fremden Einträge, aber die Testpersonen müssen es vorher wissen |
+| **Medizin und Tagebuch** | für Testpersonen zu Beginn ausgeblendet. Für Gesundheitsdaten braucht es sonst eine ausdrückliche Einwilligung |
+| **KI** | eigene Zustimmung und eigene Kostengrenze je Person |
+| **Löschen** | jede Testperson löscht ihr Konto selbst. Danach ist nichts übrig. Aus Sicherungen verschwindet es, sobald deren Frist abläuft |
+| **Verträge** | Auftragsverarbeitung mit Supabase und OpenAI abgeschlossen, bevor die erste Testperson beginnt |
+
+Auf welchem Weg Freunde die App bekommen, steht in
+[10, Abschnitt 6](10_ROADMAP_UND_ENTSCHEIDUNGEN.md).
+
+## 8. Bedrohungen und Gegenmaßnahmen
 
 | Risiko | Folge | Gegenmaßnahme **[V]** |
 |---|---|---|
 | Datenverlust ohne Backup | alles weg | Backup v2, danach automatische Sicherung, Wiederherstellung **üben** |
 | Handy verloren | fremder Zugriff | Gerätesperre, optional Face ID für Tagebuch und Gesundheit, Abmelden aus der Ferne |
 | Konto übernommen | alles lesbar | Anmeldung per Code, zweiter Faktor |
+| Testperson sieht fremde Einträge | Vertrauensbruch | Zugriffsregeln, Test mit zwei Konten bei jeder Änderung |
 | KI schreibt etwas Falsches | falscher Termin | Freigabe je Karte, Prüfung im Code, Rückgängig |
 | fremder Text gibt der KI Befehle | falscher Vorschlag | KI kann nichts verschicken und nichts freigeben |
 | Kosten laufen davon | Rechnung | Obergrenze je Tag und Monat auf dem Server |
 | Schlüssel gerät ins Repository | Missbrauch | Prüfung vor jedem Commit, Schlüssel nur im Geheimnisspeicher |
 | Anbieter fällt aus oder ändert Preise | KI weg | App läuft ohne KI weiter, Zwischenschicht für Wechsel |
 
-## 8. Was vor welchem Schritt fertig sein muss
+## 9. Was vor welchem Schritt fertig sein muss
 
 | Vor | Muss erledigt sein |
 |---|---|
 | jeder Datenübernahme | geprüftes Backup aller Geräte und der Cloud |
 | der ersten KI-Anfrage mit echten Daten | Zustimmung, Kostenbremse, Testreihe bestanden, Protokolle geprüft |
 | Tagebuch und Medizin | Schutzstufen 3 und 4 aktiv, Entscheidung zur Verschlüsselung am Gerät |
-| anderen Nutzern | rechtliche Prüfung, Verträge, Datenschutzerklärung |
+| der ersten Testperson | alle Punkte aus Abschnitt 7, Löschen einmal geübt |
+| einer Veröffentlichung | rechtliche Prüfung, Datenschutzerklärung, Folgenabschätzung |
 
-## 9. Quellen
+## 10. Quellen
 
 [Supabase: Backups](https://supabase.com/docs/guides/platform/backups),
 [DSGVO](https://supabase.com/docs/guides/security/gdpr-compliance),

@@ -1,105 +1,107 @@
-# Life OS: Abschlussbericht Phase 0
+# Life OS: Abschlussbericht Phase 1
 
-**Stand:** 27. Dezember 2026. **Phase 0 ist fertig und wartet auf deine Freigabe für Phase 1.**
-„Life OS“ ist nur der Arbeitstitel. Der Name ist noch offen.
+**Stand:** 27. Dezember 2026. **Phase 1 ist fertig und wartet auf deine Freigabe für Phase 2.**
+„Life OS“ ist nur der Arbeitstitel. Vorerst trägt die App Namen und Logo von Dali's Dashboard.
 
 ## 1. Das Ergebnis in sieben Punkten
 
-1. **Dein altes Dashboard bleibt, wie es ist.** Es wurde nichts geändert: keine Webseite, kein Code,
-   keine Datenbank.
-2. **Alune ist ein gutes Vorbild für den Aufbau:** vier Hauptpunkte, ein Tag für alles, Erfassen in
-   normaler Sprache. Wir gehen weiter: jede Karte einzeln freigeben, KI in allen Modulen, keine
-   doppelten Einträge.
-3. **Eine App für iPhone, iPad, iPhone Duo und Web** aus einem gemeinsamen Programm. Der Mac bekommt
-   zuerst die Web-App mit echter Desktop-Oberfläche im Dock, später eine eigene Hülle.
-4. **Dein Supabase-Projekt wird weiterverwendet,** mit einem getrennten Bereich für die neue App.
-5. **Die KI schlägt nur vor, du entscheidest.** GPT-6.2 Sol ist der erste Kandidat, Luna der günstige.
-   Erwartet werden etwa 3 bis 13 USD im Monat, mit fester Obergrenze.
-6. **Das größte technische Risiko ist der Abgleich zwischen Geräten.** Er wird vor dem Bau auf deinen
-   echten Geräten erprobt.
-7. **Die größte Lücke heute:** Es gibt kein automatisches Backup deiner Daten. Ein Export dauert
-   wenige Klicks, Anleitung in [07, Abschnitt 9](07_DATENMIGRATION.md).
+1. **Aussehen und Bedienung folgen der Bildschirm-Vorlage,** ohne Abweichung. Eigen sind Name, Logo,
+   App-Symbol und die Schrift der Titel.
+2. **Die Vorlage ist ausgemessen,** für alle Ansichten, die du aufgenommen hast. Sie ist privat und liegt
+   nicht in diesem öffentlichen Repository.
+3. **Die Produktbeschreibung ist vollständig:** Kern, Assistent, Module, Daten, Abläufe, Rechte, Geräte und
+   woran wir merken, dass etwas fertig ist. Sie steht in [09](09_PRODUKTSPEZIFIKATION.md).
+4. **25 Zusätze** sind einzeln aufgelistet. Jeder kommt dazu, ohne einen vorhandenen Bildschirm umzubauen.
+   Bis auf drei kannst du jeden streichen.
+5. **Nichts wird erfunden.** Für iPhone, iPad, das helle Design und einige Seiten fehlen Aufnahmen. Die Liste
+   steht in [10, Abschnitt 7](10_ROADMAP_UND_ENTSCHEIDUNGEN.md).
+6. **Freunde können testen,** am einfachsten mit der Web-App. Was vorher fertig sein muss, steht in
+   [06, Abschnitt 7](06_SICHERHEIT_DATENSCHUTZ.md).
+7. **Dein altes Dashboard bleibt, wie es ist.** Keine Webseite, kein Code und keine Datenbank wurde geändert.
 
 ## 2. Was wurde gemacht?
 
-| Schritt aus deinem Auftrag | Dokument |
+| Inhalt laut Abschnitt 27 deines Auftrags | Wo |
 |---|---|
-| 1 Projektstatus und 3 Bestandsaufnahme | [01 Status und Bestand](01_STATUS_UND_BESTAND.md) |
-| 2 Referenzanalyse | [02 Alune-Referenz](02_ALUNE_REFERENZ.md), [03 Feature-Matrix](03_FEATURE_MATRIX.md) |
-| 4 Architekturvorschlag | [04 Architektur und Plattformen](04_ARCHITEKTUR.md) |
-| 5 KI-Architektur | [05 KI-Architektur](05_KI_ARCHITEKTUR.md) |
-| 6 Gesamtplan | [06 Sicherheit und Datenschutz](06_SICHERHEIT_DATENSCHUTZ.md), [07 Datenmigration](07_DATENMIGRATION.md), [08 Design und Brand](08_DESIGN_UND_BRAND.md), [09 Produktentwurf](09_PRD_ENTWURF.md), [10 Fahrplan und Entscheidungen](10_ROADMAP_UND_ENTSCHEIDUNGEN.md) |
+| Produktvision, Zielgruppe, Nutzungsszenarien | [09](09_PRODUKTSPEZIFIKATION.md), Abschnitte 1 und 2 |
+| Hauptnavigation | 09, Abschnitt 4 |
+| Kernfunktionen getrennt von optionalen Modulen | 09, Abschnitt 6 |
+| Alle Module, Funktionsumfang | 09, Abschnitte 5, 7 und 9 |
+| AI Workflows | 09, Abschnitt 8, Technik in [05](05_KI_ARCHITEKTUR.md) |
+| Datenmodelle auf fachlicher Ebene | 09, Abschnitt 10 |
+| User Journeys | 09, Abschnitt 11 |
+| Benutzerrechte | 09, Abschnitt 12 |
+| Plattformunterschiede | 09, Abschnitt 13, Technik in [04](04_ARCHITEKTUR.md) |
+| Akzeptanzkriterien | bei jeder Funktion unter „Fertig, wenn“, allgemein in 09, Abschnitt 15 |
+| Offene Produktentscheidungen | 09, Abschnitt 17 |
 
-**Die acht Ergebnisse aus Abschnitt 27 deines Auftrags:** Feature-Matrix in 03 · Vergleich mit Alune in
-02 und 03 · zusätzliche Anforderungen in 03, Abschnitte 6 und 7 · Datenmodell in 04, Abschnitte 6 und 7,
-und in 07 · Technologievergleich und Plattformstrategie in 04 · Sicherheit und Datenschutz in 06 ·
-Migrationsrisiken in 07, Abschnitt 7.
+Dazu kamen zwei private Dateien, die du direkt bekommen hast: die Bildschirm-Vorlage und ein Vergleich von
+sechs Bildschirmen, Original und Nachbau übereinander.
 
-**Wenn du wenig Zeit hast,** lies 09 und schau dir die [Tafel zu Marke und
-Design](brand/marke-und-design.png) an. In 10 stehen deine Entscheidungen.
+**Wenn du wenig Zeit hast,** lies in 09 die Abschnitte 3 und 5. Dort stehen die Regeln und alle Zusätze.
 
 ## 3. Warum so?
 
-- **Erst verstehen, dann bauen.** Der Bestand zeigt: Was automatisch läuft, funktioniert. Was Handarbeit
-  braucht, muss leichter werden. Das prägt den ganzen Entwurf.
-- **Deine Wünsche vor meinen.** Zwei meiner Empfehlungen vom November sind geändert, weil du das
-  bestehende Supabase-Projekt behalten willst. Die Gründe stehen in
-  [10, Abschnitt 7](10_ROADMAP_UND_ENTSCHEIDUNGEN.md).
-- **Keine Kopie.** Prinzipien ja, Figuren, Texte, Icons und Farben von Alune nein.
+- **Du möchtest es genau gleich.** Meine eigenen Gestaltungsideen aus Phase 0 sind deshalb zurückgestellt.
+- **„Genau gleich“ braucht Maße, keine Eindrücke.** Darum wurde gemessen und mit einem Nachbau gegengeprüft.
+- **Zusätze stören das Bild nicht.** Sie stehen immer nach dem Vorhandenen und lassen sich abschalten.
+- **Spätere Änderungen sollen klein sein.** Name, Logo, Farben, Schrift und Texte liegen je an einer Stelle.
 
 ## 4. Welche Dateien?
 
-Neu ist nur dieser Ordner `docs/next-gen/`: elf Dokumente, eine Bildtafel und drei Icon-Entwürfe. Er
-liegt auf dem Branch `lifeos/phase-0-alune`, nicht in `main`. Keine bestehende Datei wurde geändert.
+Geändert wurde nur der Ordner `docs/next-gen/` auf dem Branch `lifeos/phase-0-alune`, nicht `main`.
+
+| Datei | Änderung |
+|---|---|
+| [09 Produktspezifikation](09_PRODUKTSPEZIFIKATION.md) | neu geschrieben, ersetzt den Entwurf |
+| [10 Fahrplan und Entscheidungen](10_ROADMAP_UND_ENTSCHEIDUNGEN.md) | Phase 2 kürzer, Freunde testen, Aufnahmeliste, deine Antworten |
+| [08 Design und Brand](08_DESIGN_UND_BRAND.md) | auf die Vorlage umgestellt |
+| [03 Feature-Matrix](03_FEATURE_MATRIX.md) | Spalte „In deiner App“ neu |
+| [06 Sicherheit und Datenschutz](06_SICHERHEIT_DATENSCHUTZ.md) | neuer Abschnitt für Testpersonen |
+| [01](01_STATUS_UND_BESTAND.md), [02](02_ALUNE_REFERENZ.md), [04](04_ARCHITEKTUR.md), [05](05_KI_ARCHITEKTUR.md), [07](07_DATENMIGRATION.md) | angepasst, wo sie der neuen Richtung widersprachen |
 
 ## 5. Welche Tests?
 
-**Keine.** Es gibt keinen neuen Code, also auch nichts zu testen. Die alten Tests habe ich nicht erneut
-laufen lassen. Ihr letzter Stand vom 7. November steht in [TEST_MATRIX.md](../TEST_MATRIX.md).
+**Keine App-Tests.** Es gibt noch keinen Code der neuen App. Die alten Tests habe ich nicht erneut laufen
+lassen. Ihr letzter Stand vom 7. November steht in [TEST_MATRIX.md](../TEST_MATRIX.md).
 
 Geprüft habe ich stattdessen:
 
-| Was | Wie |
+| Was | Ergebnis |
 |---|---|
-| Deine zwei PDFs | alle 43 Seiten angesehen |
-| Datenbank | nur gelesen: Aufbau, Zeilenzahlen, Zugriffsregeln, Sicherheitshinweise. Keine Inhalte |
-| Versionen der Bausteine | direkt in den offiziellen Paketverzeichnissen |
-| Abgleich-Werkzeuge | Dokumentation und Teile des veröffentlichten Codes gelesen |
-| iPhone Duo und Mac-Web-Apps | Apples eigene Seiten |
-| Farben | Kontrast und Unterscheidbarkeit berechnet |
+| Nachbau von sechs Bildschirmen, automatisch mit deinen Aufnahmen verglichen | 435 Text- und Symbolstellen, im Mittel 0,5 Punkte daneben, 98 % höchstens 1 Punkt |
+| 27 Flächenfarben im Nachbau | 26 höchstens 3 von 255 Stufen daneben, eine 6 |
+| Lesbarkeit der Farbpaare | berechnet, einige unter der Empfehlung, siehe [08, Abschnitt 6](08_DESIGN_UND_BRAND.md) |
+| Regeln von Apple für Testpersonen | offizielle Seiten, über den Suchindex gelesen |
 
 ## 6. Was funktioniert?
 
-Das alte Dashboard ist unverändert. Die Schritte aus Apple Health kommen täglich an, und die
-Zugriffsregeln sind auf allen Tabellen aktiv. **Von der neuen App existiert noch nichts,** nur der Plan.
+Das alte Dashboard ist unverändert. **Von der neuen App existiert noch nichts,** nur die Beschreibung und
+Probebilder.
 
 ## 7. Was ist offen?
 
-- **Reddit-Beitrag:** für mich auf keinem Weg lesbar. Ich habe nur deine Zusammenfassung verwendet.
-- **Live-Seite:** aus meiner Umgebung nicht erreichbar. Geprüft habe ich den Code in `main`, aus dem sie
-  entsteht.
-- **Alune-Webseite, App Store, OpenAI- und Expo-Seiten:** nur über einen Suchindex lesbar, nicht direkt.
-  Preise prüfe ich vor dem ersten Einsatz noch einmal.
-- **Zwei Dokumente aus deinem Auftrag fehlen:** „Neue Engineering Standards“ und „Neue Migration
-  Roadmap“. Ich habe sie im Repository nicht gefunden.
-- **Alune-Ansichten ohne Screenshot:** Aufgabenseite, Pomodoro, Einstellungen, iPhone und iPad.
-- **Der Produktentwurf ist ein Entwurf.** Vollständig wird er in Phase 1.
+- **Aufnahmen** von iPhone, iPad und einigen Seiten, siehe
+  [10, Abschnitt 7](10_ROADMAP_UND_ENTSCHEIDUNGEN.md).
+- **Sechs Produktfragen** in [09, Abschnitt 17](09_PRODUKTSPEZIFIKATION.md). Keine hält Phase 2 auf. Ohne
+  Antwort gilt mein Vorschlag.
+- **Der Abgleich zwischen Geräten** ist noch nicht erprobt. Das kommt in Phase 3.
+- **Kein automatisches Backup** deiner heutigen Daten. Ein Export dauert wenige Klicks, Anleitung in
+  [07, Abschnitt 9](07_DATENMIGRATION.md).
 
 ## 8. Welche Risiken?
 
-Die vier wichtigsten: zu großer Umfang auf einmal, Abgleich zwischen Geräten, fehlende automatische
-Sicherung, falsche KI-Vorschläge. Was wir dagegen tun, steht in
-[10, Abschnitt 8](10_ROADMAP_UND_ENTSCHEIDUNGEN.md).
+Neu dazugekommen sind drei: fehlende Ansichten, zu große Ähnlichkeit für eine Veröffentlichung im App Store
+und Daten anderer Menschen beim Testen. Die ganze Liste mit Gegenmaßnahmen steht in
+[10, Abschnitt 10](10_ROADMAP_UND_ENTSCHEIDUNGEN.md).
 
 ## 9. Was ist der nächste Schritt?
 
-**Phase 1, die Produktspezifikation.** Kein Code, keine Kosten. Dafür brauche ich deine Freigabe und
-drei Antworten:
+**Phase 2, die klickbare Vorschau.** Keine Kosten, nur erfundene Daten. Dafür brauche ich:
 
-1. **Nur für dich,** oder sollen später auch andere die App nutzen? Mein Vorschlag: nur für dich.
-2. **Welche Geräte hast du?** iPhone, iPhone Duo, iPad, Mac, und ist auf dem Mac Platz für Xcode, Apples
-   Bauprogramm?
-3. **Gibt es die zwei fehlenden Dokumente?** Wenn nicht, arbeiten wir mit den Regeln aus deinem Auftrag.
+1. deine Freigabe,
+2. ein neues, **privates** Repository, weil Vorlage und Aufnahmen nicht hierher gehören,
+3. die Aufnahmen von iPhone und iPad. Am Mac kann ich ohne sie beginnen.
 
 ## Kennzeichen in den Dokumenten
 
@@ -111,5 +113,8 @@ drei Antworten:
 | **[I]** | aus einer offiziellen Seite, aber nur über den Suchindex gelesen |
 | **[V]** | mein Vorschlag |
 | **[A]** | Annahme, noch nicht belegt |
+| **gleich, Zusatz, offen** | nur in 03 und 09, dort oben erklärt |
 
-Die Dokumente vom November in [docs](../) gelten weiter, wo dieser Ordner nichts anderes sagt.
+Die Dokumente vom November in [docs](../) gelten weiter, wo dieser Ordner nichts anderes sagt. Den Bericht zu
+Phase 0 findest du im
+[Stand davor](https://github.com/darad11/dalis-dashboard/blob/828c793/docs/next-gen/README.md).

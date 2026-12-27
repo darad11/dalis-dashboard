@@ -1,142 +1,111 @@
 # 08 · Design- und Brand-Konzept
 
-**Stand:** 27. Dezember 2026, Phase 0. Erste Richtungen. **Nichts davon ist entschieden.** Die
-ausgearbeiteten Bildschirme kommen in Phase 2, danach wählst du.
+**Stand:** 27. Dezember 2026, Phase 1. **Entschieden:** Aussehen und Bedienung folgen der Bildschirm-Vorlage
+ohne Abweichung. Meine eigenen Richtungen aus Phase 0 sind zurückgestellt, siehe Abschnitt 8.
 
-![Tafel mit Namen, Icons, Farben, Schrift und einer Probe auf dem iPhone Duo](brand/marke-und-design.png)
+## 1. Was jetzt gilt
 
-## 1. Haltung
+1. **Gleich wie die Vorlage.** Aufbau, Flächen, Farben, Abstände, Rundungen, Symbole, Zustände, Abläufe.
+2. **Eigen sind** Name, Logo, App-Symbol und die Schrift der Titel. So hast du es festgelegt.
+3. **Zusätze** entstehen aus denselben Bausteinen. Die Liste steht in
+   [09, Abschnitt 5](09_PRODUKTSPEZIFIKATION.md).
+4. **Danach ändern wir einzeln,** was dir nicht gefällt. Jede Änderung zeigt vorher und nachher.
 
-Die App soll sich anfühlen wie ein aufgeräumter Schreibtisch am Abend: dunkel, ruhig, und das Eine,
-das jetzt zählt, liegt oben.
+Die Vorlage mit allen Maßen, Farben und Bildern ist privat. Du hast sie als Datei bekommen. Sie liegt nicht
+in diesem öffentlichen Repository.
 
-1. **Ein nächster Schritt.** Jeder Bildschirm hat höchstens eine gefüllte Signalfläche.
-2. **Listen statt Kachelwand.** Linien und Abstand gliedern. Karten nur, wenn etwas wirklich
-   zusammengehört und angefasst wird.
-3. **Farbe hat eine Aufgabe.** Minze heißt „hier geht es weiter“, Bereichsfarben heißen „das gehört
-   zu“. Sonst bleibt alles grau.
-4. **Erledigtes wird leiser,** nicht bunt gefeiert.
-5. **Echte Daten oder ein ehrlicher Leerzustand.** Keine Zierdiagramme.
+## 2. Wie weit die Vorlage ist
 
-## 2. Name
+| Teil | Stand |
+|---|---|
+| **Web-App am Mac, dunkel** | vermessen: 12 Bildschirme, 13 Bausteine, dazu Farben, Schriftgrößen, Rundungen, Schatten, Symbole |
+| **Gegenprobe** | sechs Bildschirme aus den Werten nachgezeichnet und automatisch mit deinen Aufnahmen verglichen |
+| **iPhone, iPad, helles Design, mehrere Seiten** | fehlen noch, siehe [10, Abschnitt 7](10_ROADMAP_UND_ENTSCHEIDUNGEN.md) |
 
-| Vorschlag | Dahinter | Gegenprobe |
-|---|---|---|
-| **Lotse** | bringt Schiffe sicher in den Hafen, passt zur Frage nach dem nächsten Schritt | international kaum bekannt |
-| **Lichtung** | helle, freie Stelle im Wald, passt zu Überblick statt Überfülle | klingt mehr nach Ruhe als nach Vorankommen |
-| **Tagfalter** | Tag und Falten in einem Wort, passt zum Duo | kann verspielt wirken |
-| **Stetig** | jeden Tag ein kleines Stück | Alltagswort, vermutlich schwer zu schützen |
+**Ergebnis der Gegenprobe:** 435 Text- und Symbolstellen, im Mittel 0,5 Punkte daneben, 98 % höchstens
+1 Punkt. 27 Flächenfarben, 26 davon höchstens 3 von 255 Stufen daneben, eine 6. Das ist ein Bildvergleich,
+kein Test einer fertigen App.
 
-**Mein Favorit ist Lotse.** Kurz, freundlich, und er beschreibt genau die Aufgabe der App.
+## 3. Schrift
 
-Ich habe jeden Namen grob im Netz gesucht und keine gleichnamige Planer-App gefunden. Das ist **keine
-Markenprüfung**. Vor einer Veröffentlichung im App Store braucht es eine richtige Recherche. Für die
-rein private Nutzung reicht der Name als Arbeitstitel.
+Du hast geschrieben, dass dir die Schrift aus meinem Entwurf gefällt. Das setze ich so um:
 
-Der Name steht in der neuen App an **einer** Stelle und lässt sich dort jederzeit tauschen. Bis zur
-Entscheidung heißt das Projekt neutral „Life OS“.
+| Zweck | Schrift |
+|---|---|
+| Titel und große Zahlen | **Instrument Sans**, halbfett, frei lizenziert |
+| alles andere | **Systemschrift** des Geräts, auf Apple-Geräten San Francisco |
 
-## 3. App-Icon
+Größen und Zeilenabstände kommen aus der Vorlage. Uhrzeiten und Zahlen in Spalten stehen in gleich breiten
+Ziffern. Keine Serifenschrift.
 
-| Richtung | Idee | Stärke | Schwäche |
-|---|---|---|---|
-| **Die Linie** | aus einer Schleife wird ein Weg mit einem Ziel, liest sich auch als kleines l | persönlich, sofort wiederzuerkennen, auch klein gut lesbar | wirkt handschriftlich, muss zur sachlichen Oberfläche passen |
-| **Die Öffnung** | dunkler Raum, eine Tür steht offen, Licht fällt herein | Stimmung, eigenständig | in 29 Punkten Größe schon etwas fein |
-| **Der nächste Schritt** | drei Balken wie eine Treppe, der nächste leuchtet | klarste Aussage, sehr gut lesbar | Balken sind eine häufige Form |
+## 4. Name, Logo, App-Symbol
 
-**Mein Favorit ist die Linie.** Die Dateien liegen als Vektoren in [brand](brand/). Keine Form ist von
-Alune abgeleitet: keine Figur, kein Korallton.
+- **Vorerst** das Logo und das App-Symbol von Dali's Dashboard, zum Beispiel
+  [icon-512.png](../../icons/icon-512.png). Sie stehen überall, wo das Vorbild Logo oder Figur zeigt.
+- Der Assistent heißt vorerst „Dali“.
+- Einen eigenen Namen und ein eigenes Zeichen kannst du jederzeit später wählen.
 
-## 4. Farbe
+## 5. Eine Stelle für jede Entscheidung
 
-**Dunkel ist die Hauptansicht, Hell ist gleichwertig.**
+Damit „sukzessive anpassen“ wirklich einfach bleibt, steht jedes dieser Dinge genau einmal im Programm:
 
-| Rolle | Dunkel | Hell |
-|---|---|---|
-| Grund | `#000000` | `#F4F5F4` |
-| Fläche 1, Spalten | `#111213` | `#FFFFFF` |
-| Fläche 2, Karten und Felder | `#1A1B1D` | `#ECEEED` |
-| Fläche 3, aktiv | `#242628` | wird in Phase 2 festgelegt |
-| Linie | `#2E3133` | `#DADDDB` |
-| Schrift: wichtig, Zusatz, leise | `#F3F5F4` · `#B3B9B6` · `#8A918E` | `#111413` · `#4A504D` · `#666D6A` |
-| **Signal Minze** | `#4FD1A5` | `#0B7A59` |
-| Warnung · Fehler | `#F2C14E` · `#FF7A70` | wird in Phase 2 festgelegt |
+| Was | Folge einer Änderung |
+|---|---|
+| Name | überall neu, auch in Sätzen |
+| Logo und App-Symbol | ein Bild tauschen |
+| Farben | eine Tabelle, dunkel und hell |
+| Schrift und Größen | eine Tabelle |
+| Abstände und Rundungen | eine Tabelle |
+| Texte | eine Datei je Sprache |
+| Symbole | eine Sammlung mit festen Namen |
 
-**Lesbarkeit, berechnet nach WCAG.** Mindestens 4,5 ist nötig:
+**Symbole** kommen aus zwei frei nutzbaren Sammlungen, [Tabler](https://github.com/tabler/tabler-icons) mit
+MIT-Lizenz und [Lucide](https://github.com/lucide-icons/lucide) mit ISC-Lizenz. Etwa zehn zeichne ich selbst,
+weil keine Sammlung sie passend hat.
 
-| Kombination | Dunkel | Hell |
-|---|---|---|
-| wichtige Schrift auf Fläche 2 | 15,7 | 15,9 |
-| Zusatz auf Fläche 2 | 8,6 | 7,1 |
-| leise Schrift auf Fläche 2 | 5,4 | 4,5 |
-| Minze auf Fläche 2 | 9,0 | 4,6 |
-| Schrift auf Minze | 10,1 | 5,3 |
+## 6. Lesbarkeit und Bedienhilfen
 
-**Warum Minze?** Alune arbeitet mit einem Korallton, viele KI-Apps mit Violett und Blau. Minze ist von
-beiden klar entfernt, leuchtet auf Schwarz stark und bleibt trotzdem ruhig.
+- **Kontrast:** Haupttext und Nebentext der Vorlage sind sehr gut lesbar. Einige andere Farbpaare liegen unter
+  der Empfehlung von 4,5, vor allem weiße Schrift auf der Hauptfarbe. Weil du keine Abweichung willst, bleibt
+  das zunächst so. Mein Vorschlag als Zusatz: Schaltest du am Gerät „Kontrast erhöhen“ ein, nimmt die App
+  kräftigere Farben.
+- **Große Schrift:** Die App folgt der Schriftgröße des Geräts. Bei der normalen Einstellung sieht sie aus wie
+  die Vorlage.
+- **Bewegung reduzieren** wird beachtet.
+- **Farbe allein** trägt nie eine Information, es gibt immer ein Symbol oder einen Namen dazu. So macht es auch
+  die Vorlage.
 
-**Lebensbereiche.** Nur als kleine Markierung, immer mit Name oder Symbol:
+## 7. Fensterbreiten
 
-| Termine | Gewohnheiten | Ziele | Tagebuch | Notizen | Medizin | Bibliothek | Aufgaben |
-|---|---|---|---|---|---|---|---|
-| `#5E92D4` | `#AAAB3E` | `#F4D66C` | `#C0B2E6` | `#C1DDEA` | `#D47192` | `#B2783D` | ohne Farbe, Ring |
-
-Diese Farben lassen sich auch bei Rot-Grün-Schwäche unterscheiden. Das ist berechnet, nicht mit
-Menschen getestet. Meine erste Auswahl konnte es nicht: Dort fielen zwei Bereiche fast zusammen.
-
-## 5. Schrift
-
-| Zweck | Schrift | Größe |
-|---|---|---|
-| Titel und große Zahlen | **Instrument Sans**, halbfett, frei lizenziert | 34, 24, Zahlen 48 |
-| alles andere | **Systemschrift** des Geräts, auf Apple-Geräten San Francisco | 17, 15, 13 |
-
-Die Systemschrift ist gestochen scharf, kennt alle Schriftgrößen aus den iPhone-Einstellungen und lädt
-sofort. Instrument Sans gibt den Titeln einen eigenen Ton. Uhrzeiten und Zahlen stehen in gleich
-breiten Ziffern, damit Spalten nicht springen. Keine Serifenschrift.
-
-## 6. Form und Bewegung
-
-- **Abstände** in festen Stufen: 4, 8, 12, 16, 24, 32, 48. Dichte vor Leere, aber mit Luft zum Lesen.
-- **Rundungen:** 10 klein, 14 Felder, 18 Karten, 28 Fenster. Außen immer größer als innen.
-- **Tiefe** entsteht durch hellere Flächen, nicht durch Schatten. Kein Leuchten, kein Farbverlauf.
-- **Glas** nur dort, wo iOS es selbst für Leisten verwendet.
-- **Bewegung** erklärt, was passiert: eine Karte wandert in den Tag, ein Häkchen setzt sich. Unter
-  0,3 Sekunden. „Bewegung reduzieren“ wird beachtet.
-- **Symbole** aus einer Familie, gleiche Strichstärke, nur wo sie schneller sind als ein Wort.
-
-## 7. Layout nach Fensterbreite
+Für schmale Fenster, iPhone und iPad fehlen Aufnahmen. Diese Stufen sind mein technischer Vorschlag und
+gelten nur, bis sie da sind:
 
 | Breite in Punkten | Beispiel | Aufbau |
 |---|---|---|
-| bis 600 | iPhone, Duo zugeklappt, halbes Duo-Fenster | eine Spalte, Leiste unten, Eingabefeld darüber |
-| 600 bis 840 | Duo hochkant offen, iPad im Teilfenster | schmale Leiste links, eine breite Spalte, Details als Fläche von rechts |
-| 840 bis 1100 | Duo quer offen, großes iPad hochkant | schmale Leiste, Liste, dazu Detail oder Assistent |
-| ab 1100 | iPad quer, Mac, Web | Seitenleiste mit Text, zwei Spalten, Assistent bei Bedarf |
+| bis 600 | iPhone, Duo zugeklappt, halbes Duo-Fenster | eine Spalte, Leiste unten |
+| 600 bis 840 | Duo hochkant offen, iPad im Teilfenster | schmale Leiste links, eine breite Spalte |
+| 840 bis 1100 | Duo quer offen, großes iPad hochkant | schmale Leiste, zwei Spalten |
+| ab 1100 | iPad quer, Mac, Web | wie die Vorlage |
 
-Der Wechsel zwischen den Stufen ändert nur die Anordnung, nie den Inhalt. Die genauen Grenzen legen
-wir in Phase 2 an echten Bildschirmen fest.
+Der Wechsel zwischen den Stufen ändert nur die Anordnung, nie den Inhalt.
 
-## 8. Wie wir „KI-Einheitslook“ vermeiden
+## 8. Zurückgestellt aus Phase 0
 
-| Dein Ausschluss | Unsere Regel |
-|---|---|
-| Kartenraster | Listen mit Linien, höchstens eine Karte im sichtbaren Bereich hervorgehoben |
-| Farbverläufe, violett-blaues Leuchten | keine Verläufe, eine Signalfarbe, kein Leuchten |
-| Glas überall | nur Systemleisten |
-| beliebige Icons | Farbe oder Symbol, nicht beides als Schmuck |
-| riesige Abstände | feste Stufen, Dichte wird am Duo zugeklappt geprüft |
-| Fake-Diagramme | Diagramm nur mit echten Werten und einer Frage, die es beantwortet |
+Nichts davon wird gebaut. Falls du später etwas Eigenes möchtest, ist es ein Startpunkt: die
+[Tafel mit allen Entwürfen](brand/marke-und-design.png) und die
+[ausführliche Fassung aus Phase 0](https://github.com/darad11/dalis-dashboard/blob/828c793/docs/next-gen/08_DESIGN_UND_BRAND.md).
 
-## 9. Verhältnis zu den Richtungen vom Oktober
+| Thema | Entwurf | Stand |
+|---|---|---|
+| **Name** | Lotse, Lichtung, Tagfalter, Stetig | zurückgestellt. Keine Markenprüfung gemacht |
+| **App-Symbol** | die Linie, die Öffnung, der nächste Schritt, als Vektoren in [brand](brand/) | zurückgestellt |
+| **Farbwelt** | Schwarz und Anthrazit mit Minze | ersetzt durch die Vorlage |
+| **Titelschrift** | Instrument Sans | **übernommen** |
 
-A, B und C waren noch nicht entschieden. Dein neuer Auftrag beschreibt die Richtung jetzt klarer:
-tiefes Schwarz und Anthrazit wie in **A**. Dazu schlage ich die Signalfarbe Minze und die Titelschrift
-aus **B** vor. Bernstein und Nachtblau aus **C** entfallen. Die alten Studien bleiben unverändert auf dem Branch
-`concept/visual-prototype`.
+Die Richtungen A, B und C vom Oktober entfallen ebenfalls, bis auf diese Schrift aus B. Die alten Studien
+bleiben unverändert auf dem Branch `concept/visual-prototype`.
 
-## 10. Was in Phase 2 folgt
+## 9. Was in Phase 2 folgt
 
-Mehrere ausgearbeitete Richtungen zur Wahl und Bildschirme für Heute, Assistent, Aufgaben,
-Gewohnheiten, Ziele, Kalender, Tagebuch und Bibliothek. Jeweils für iPhone, iPad, Desktop und das
-iPhone Duo in beiden Zuständen, dunkel und hell, auch mit großer Schrift.
+Die fehlenden Ansichten vermessen, sobald deine Aufnahmen da sind, und eine **klickbare Vorschau** mit
+erfundenen Daten. Darin gehst du durch alle bekannten Bildschirme und sagst, ob es passt.

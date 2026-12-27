@@ -1,15 +1,17 @@
 # 02 · Alune-Referenzanalyse
 
-**Stand:** 27. Dezember 2026, Phase 0.
+**Stand:** 27. Dezember 2026, Phase 1.
 
-Alune ist Vorbild für Aufbau, Funktionen und Abläufe. Texte, Maskottchen, Icons, Logo und Quellcode
-werden **nicht** übernommen. Deine eigenen Testeinträge aus den Screenshots sind hier umschrieben.
+Alune ist Vorbild für Aufbau, Funktionen und Abläufe. Seit deiner Antwort vom 27. Dezember gilt das auch
+für Aussehen und Bedienung. Name, Figur, Logo, Bilddateien und Quellcode werden **nicht** übernommen.
+Die genaue Bildschirm-Vorlage mit allen Maßen ist privat und liegt nicht in diesem öffentlichen
+Repository. Deine eigenen Testeinträge aus den Screenshots sind hier umschrieben.
 
 ## 1. Quellen und wie sicher sie sind
 
 | Zeichen | Quelle | Sicherheit |
 |---|---|---|
-| **[S]** | Deine zwei PDFs: 43 Seiten der Web-App auf dem Mac, davon 4 doppelt | hoch, direkt gesehen |
+| **[S]** | Deine zwei PDFs mit 43 Seiten der Web-App auf dem Mac, davon 4 doppelt, und drei einzelne Screenshots | hoch, direkt gesehen |
 | **[I]** | Offizielle Seiten von Alune und App Store, gelesen über den Suchindex | mittel, nicht direkt geöffnet |
 | **[A]** | Annahme oder Schluss | nur als Annahme verwenden |
 
@@ -21,11 +23,11 @@ deine Zusammenfassung aus dem Auftrag. Widersprechen sich Quellen, gelten die Sc
 
 ```
 Heute          ein Tag, alle Arten von Einträgen zusammen
-Aufgaben       Aufgabenliste (kein Screenshot vorhanden)
+Aufgaben       Aufgabenliste, kein Screenshot vorhanden
 Alune          der KI-Assistent
 Leben          Übersicht mit Kacheln
   Ziele · Gewohnheiten · Tagebuch · Notizen · Kalender
-  Erinnerungen (nur Kachel) · Medizin · Bibliothek · Pomodoro
+  Erinnerungen, nur als Kachel · Medizin · Bibliothek · Pomodoro
 + Neu          überall erreichbar, sechs Eintragsarten
 ```
 
@@ -37,14 +39,14 @@ Strukturgedanke und lässt sich auf jede Bildschirmgröße übertragen. **[S]**
 | Modul | Gesehen **[S]** | Offen oder schwach |
 |---|---|---|
 | **Heute** | Datum, Begrüßung, Tagesleiste mit heute in der Mitte, vier Filter (Gewohnheiten, Termine, Aufgaben, Medizin), zwei Spalten „mit Uhrzeit“ und „jederzeit“, Erledigt einklappbar, Eingabeleiste mit Mikrofon | die Filter sind unbeschriftet; der Unterschied der Spalten erklärt sich nicht von selbst |
-| **Aufgaben** | nur indirekt: Titel, Tag, Uhrzeit, Wiederholung, Ausrufezeichen | Seite nicht abgebildet; Aufgabe und Erinnerung werden vermischt |
+| **Aufgaben** | nur indirekt: Titel, Tag, Uhrzeit, Wiederholung, Ausrufezeichen | Seite nicht abgebildet; dieselbe Sache heißt einmal Aufgabe und einmal Erinnerung |
 | **Kalender** | Monatsraster ab Montag, farbige Einträge je Tag, daneben der gewählte Tag, dieselben vier Filter | keine Tages- oder Wochenansicht sichtbar |
 | **Gewohnheiten** | Heute, Jahreskarte, Alle; Ja/Nein oder Menge; bestimmte Tage, Wochen- oder Monatsziel; Kategorie, Erinnerung, verknüpftes Ziel; Serie, beste Serie, Prozent; Verlauf | keine Pause, kein Enddatum sichtbar |
 | **Ziele** | Kategorie, Prozent, Balken, abhakbare Meilensteine, Filter | kein „nächster Schritt“ |
 | **Tagebuch** | Titel, Text, Diktat, Rückgängig, Suche, Export als PDF, Markdown, Text, CSV | Stimmung nur im Text erwähnt |
 | **Notizen** | Karten mit Titel, Datum, Vorschau; Suche; Export | keine Verknüpfungen sichtbar |
 | **Medizin** | Medikament oder Supplement, aktive Wochentage, Dosen, Verlauf, Haken in Heute und Kalender | erscheint auch an Tagen vor dem Anlegen |
-| **Bibliothek** | Bücher, Filme, Serien, Spiele; Notizen, optionaler Zeitplan, 1 bis 5 Sterne | kein Fortschritt, kein Cover, kein Autor |
+| **Bibliothek** | Bücher, Filme, Serien, Spiele und eigene Kategorien, die sich ordnen lassen; Notizen, optionaler Zeitplan, 1 bis 5 Sterne | kein Fortschritt, kein Cover, kein Autor |
 | **Pomodoro** | Kachel mit Schloss | laut Alune kostenpflichtig **[I]**, nicht gesehen |
 | **Einstieg** | Rundgang in fünf Schritten mit Beispielen zum Antippen; Katalog aller Funktionen | – |
 
@@ -66,31 +68,37 @@ Das ist der wertvollste Teil der Screenshots. Du hast Alune fünf Dinge in einem
 | Beobachtung **[S]** | Folge für unsere App |
 |---|---|
 | Aus fünf Dingen wurden **drei Vorschläge**. Buch und Serie lehnte die KI ab, weil diese Bereiche getrennt verwaltet werden | Die KI arbeitet mit **allen** freigegebenen Modulen, auch Bibliothek, Notizen, Zielen und Tagebuch |
-| Es gab **nur eine Freigabe für alles** zusammen | Jeder Vorschlag wird **einzeln** angenommen, geändert oder abgelehnt |
+| Es gab **nur eine Freigabe für alles** zusammen | Die gemeinsame Freigabe bleibt. Zusätzlich lässt sich jede Karte vorher **einzeln** ändern oder herausnehmen |
 | „um 19:00“ zu einer vorhandenen Aufgabe erzeugte einen **zweiten Eintrag**. Danach stand sie doppelt in Heute | Vor jedem Anlegen wird geprüft, ob es den Eintrag schon gibt. Änderungen zeigen **vorher und nachher** |
-| Du hast gefragt, warum die Aufgabe nicht im Zeitplan steht | Die Oberfläche muss „mit Uhrzeit“ und „jederzeit“ selbst erklären |
+| Du hast gefragt, warum die Aufgabe nicht im Zeitplan steht | Die Spalten bleiben gleich. Der Assistent erklärt den Unterschied, und eine nachgereichte Uhrzeit verschiebt den Eintrag |
 | Auf die Frage nach dem Modell gab es **keine Auskunft** | Anbieter und Modell stehen offen in den Einstellungen |
 | Deine Nachricht erschien zweimal, Ursache unbekannt | Senden ist gegen Doppeltippen gesichert |
 
 Diese Fälle gehören als feste Prüffälle in unsere Testreihe, siehe
 [05 KI-Architektur](05_KI_ARCHITEKTUR.md).
 
-## 6. Gestaltung: übernehmen, nicht kopieren
+## 6. Gestaltung: was gilt
 
-| Gutes Prinzip | Unsere eigene Umsetzung |
+In Phase 0 war geplant, nur die Prinzipien zu übernehmen. Du möchtest es anders. Jetzt gilt:
+
+| Gleich wie im Vorbild | Eigen |
 |---|---|
-| ruhige, dunkle Oberfläche mit wenigen Flächenstufen | eigene Schwarz- und Anthrazitwerte |
-| **eine** warme Akzentfarbe | andere Farbe, damit keine Verwechslung entsteht |
-| Farbe je Modul | feste Zuordnung überall gleich. Bei Alune wechselt sie: Medizin ist einmal blau, einmal violett |
-| große, ruhige Schrift | eigenes Schriftkonzept, siehe [08](08_DESIGN_UND_BRAND.md) |
-| freundliche leere Ansichten mit genau einer nächsten Aktion | eigene Texte, keine Figur |
-| gleiche Bausteine in jedem Modul: Liste, Detail, Formular | eigenes Komponenten-Set |
+| Aufbau, Reihenfolge, Bedienung, Abläufe | Name der App und des Assistenten |
+| Flächen, Farben, Abstände, Rundungen | Logo und App-Symbol, vorerst die von Dali's Dashboard |
+| Form und Größe der Symbole | die Symboldateien selbst: aus freien Sammlungen, einige gezeichnet |
+| Zustände: gewählt, erledigt, leer | Schrift der Titel aus dem Entwurf von Phase 0 |
+| kurze, freundliche Beschriftungen, zentral abgelegt | Programmcode, Datenmodell, KI-Anbindung |
 
-**Nicht übernehmen:** Maskottchen, Illustrationen, Icons, Texte, Farbton des Akzents, den Aufbau
-Pixel für Pixel.
+**Eigenheiten, die zunächst bleiben:** Handy-Wortwahl am Desktop, eine gekürzte Beschriftung in der
+Seitenleiste, uneinheitliche Datumsformate, zwei verschiedene Farben für Medizin. Stört dich etwas davon,
+ändern wir es einzeln.
 
-**Schwächen, die wir vermeiden:** Handy-Wortwahl am Desktop („Tippe“), abgeschnittene deutsche
-Beschriftung in der Seitenleiste, uneinheitliche Datumsformate, kaum Tastaturbedienung.
+**Fehler, die nicht übernommen werden:** die doppelte Nachricht im Gespräch und die zweite Aufgabe beim
+Nachreichen einer Uhrzeit.
+
+**Grenze.** Für dich und einen kleinen Testkreis ist das der schnellste Weg. Vor einer Veröffentlichung im
+App Store braucht die App ein eigeneres Aussehen und eigene Texte, siehe
+[10, Abschnitt 6](10_ROADMAP_UND_ENTSCHEIDUNGEN.md).
 
 ## 7. Plattformen, Preis und Grenzen laut Alune **[I]**
 
@@ -113,14 +121,16 @@ Mikrofon. Laut Website genehmigt man einzeln, der Screenshot zeigt eine gemeinsa
 
 ## 8. Was ich nicht gesehen habe
 
-Aufgabenseite, Pomodoro, Einstellungen, Tastaturkürzel, Suche über alles, Bearbeiten-Formulare,
-Wiederholungen, helles Design, echte Ansichten auf iPhone, iPad und iPhone Duo. Wenn dir davon etwas
-besonders wichtig ist, reichen einzelne Screenshots.
+Aufgabenseite, Erinnerungen, Pomodoro, Einstellungen, Tastaturkürzel, mehrere Formulare, helles Design und
+alle Ansichten auf iPhone, iPad und iPhone Duo. Das ist seit deiner Entscheidung wichtig: Was fehlt, kann
+ich nicht gleich nachbauen, und erfinden werde ich es nicht. Die Liste der Aufnahmen steht in
+[10, Abschnitt 7](10_ROADMAP_UND_ENTSCHEIDUNGEN.md).
 
 ## 9. Quellen
 
-- Screenshots: `Bildschirmfoto 2026-12-27 um 15.39.46` (16 Seiten) und `… 15.54.54` (27 Seiten). Sie
-  enthalten persönliche Einträge und liegen deshalb **nicht** in diesem öffentlichen Repository.
+- Screenshots: `Bildschirmfoto 2026-12-27 um 15.39.46` mit 16 Seiten, `… 15.54.54` mit 27 Seiten und drei
+  einzelne Bilder aus deinem Auftrag. Sie enthalten persönliche Einträge und liegen deshalb **nicht** in
+  diesem öffentlichen Repository.
 - Über den Suchindex, 27.12.2026: [App Store US](https://apps.apple.com/us/app/alune-ai-daily-adhd-planner/id6761420047),
   [Alune](https://aluneapp.com/), [Brain Dump](https://aluneapp.com/brain-dump-app),
   [Preise](https://aluneapp.com/fr/pricing), [Vergleich mit Routinery](https://aluneapp.com/ja/alune-vs-routinery),

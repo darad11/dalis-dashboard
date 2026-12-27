@@ -1,6 +1,6 @@
 # 04 · Architekturvorschlag und Plattformstrategie
 
-**Stand:** 27. Dezember 2026, Phase 0. Vorschlag, noch nichts gebaut.
+**Stand:** 27. Dezember 2026, Phase 1. Vorschlag, noch nichts gebaut.
 **[G]** geprüft an der Originalquelle · **[I]** offizielle Seite, über den Suchindex gelesen ·
 **[V]** Vorschlag · **[A]** Annahme.
 
@@ -33,6 +33,9 @@ ab iOS 16.4. SDK 59 ist in der Testphase und wird für Januar erwartet **[I]**. 
 nehmen wir die dann stabile Version.
 
 ## 3. Plattformen
+
+Wie die App auf jedem Gerät aussieht, bestimmt seit Phase 1 die Bildschirm-Vorlage. Die Spalte „Oberfläche“
+ist mein Vorschlag und gilt nur dort, wo eine Aufnahme fehlt.
 
 | Plattform | Umsetzung | Oberfläche |
 |---|---|---|
@@ -87,8 +90,9 @@ Punktgrößen nennt Apple nicht. Aus den Pixeln gerechnet, bei dreifacher Auflö
 | Fenster passt nicht | Eingabefenster wird breit zur Seitenfläche, schmal wieder zum unteren Blatt |
 
 **Ehrliche Grenze:** Die App reagiert auf die neue Fenstergröße. Sie erkennt nicht das Scharnier. In
-meiner Umgebung kann ich nur Fenstergrößen simulieren. Echtes Falten lässt sich nur auf deinem Gerät
-oder in Apples Simulator prüfen. Dafür braucht es Xcode 27.1 **[I]**.
+meiner Umgebung kann ich nur Fenstergrößen simulieren. Echtes Falten lässt sich nur auf einem echten
+Gerät oder in Apples Simulator prüfen. Du hast kein iPhone Duo genannt, also bleibt der Simulator auf deinem
+Mac. Dafür braucht es Xcode 27.1 **[I]**.
 
 ### 3.3 Was auf welcher Plattform geht
 
@@ -188,9 +192,12 @@ erfundenen Daten. Zwei aktive Gratis-Projekte sind erlaubt, siehe ADR-004 in
 
 ## 7. Neues Datenmodell, Entwurf
 
+Die fachliche Fassung mit allen Angaben und Regeln steht in
+[09, Abschnitt 10](09_PRODUKTSPEZIFIKATION.md). Hier die technische Gruppierung.
+
 | Gruppe | Tabellen |
 |---|---|
-| **Planung** | Aufgaben, Termine, Kalender, Erinnerungen, Wiederholungsregeln, Inbox |
+| **Planung** | Aufgaben, Termine, Kalender, Erinnerungen, Wiederholungsregeln |
 | **Ordnung** | Lebensbereiche, Projekte, Verknüpfungen zwischen beliebigen Einträgen |
 | **Leben** | Gewohnheiten und Protokoll, Ziele und Meilensteine, Tagebuch, Notizen, Listen, Bibliothek, Medikamente mit Plan und Protokoll, Fokus-Sitzungen, Wochenrückblick |
 | **KI** | Gespräche, Vorschläge und deren Verlauf, Gedächtnis, Zustimmungen, Verbrauch |
@@ -215,7 +222,7 @@ gelöscht am · Versionsnummer · Herkunft (selbst, KI, Import, Apple).
 |---|---|---|
 | Supabase Gratis | jetzt | 0 |
 | Supabase Pro: tägliche Sicherung, keine Pause | bevor die neue App dein Hauptwerkzeug wird | 25 USD im Monat |
-| Apple Developer Program | sobald die App dauerhaft aufs iPhone soll. Mit kostenloser Apple-ID läuft sie nur 7 Tage **[I]** | 99 USD im Jahr |
+| Apple Developer Program | sobald die App dauerhaft aufs iPhone soll oder Freunde sie dort testen. Mit kostenloser Apple-ID läuft sie nur 7 Tage **[I]** | 99 USD im Jahr |
 | Bauen der iPhone-App | auf deinem Mac kostenlos, sonst Expo mit rund 15 kostenlosen iPhone-Builds im Monat **[I]** | 0 |
 | Web-Hosting, etwa Vercel, private Nutzung | ab Phase 4 | 0 **[I]** |
 | KI | ab dem ersten echten Einsatz | 3 bis 13 USD im Monat, siehe [05](05_KI_ARCHITEKTUR.md) |
@@ -232,7 +239,7 @@ Monat.
 | Web wirkt wie ein großes Handy | Desktop-Oberfläche als eigenes Arbeitspaket mit eigener Abnahme |
 | Bausteine im Alpha-Stadium brechen | erst in Phase 7, App läuft ohne sie |
 | Versionswechsel bei Expo | nur stabile Versionen, Wechsel als eigener Schritt |
-| iPhone-Bau braucht Mac oder Dienst | früh klären, siehe Entscheidungen in [10](10_ROADMAP_UND_ENTSCHEIDUNGEN.md) |
+| iPhone-Bau braucht Mac oder Dienst | geklärt: Du hast einen Mac mit Xcode. Den passenden Stand prüfen wir vor Phase 4 |
 | Eingriff in die echte Datenbank | getrennter Bereich, nur hinzufügen, Backup, Freigabe |
 | Gemeinsamer Gratis-Tarif wird eng | heute 14 MB, Verbrauch wird beobachtet |
 

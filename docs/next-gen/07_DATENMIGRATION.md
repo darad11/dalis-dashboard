@@ -1,6 +1,6 @@
 # 07 · Datenmigrationskonzept
 
-**Stand:** 27. Dezember 2026, Phase 0. **Nur ein Plan. Es wurde nichts migriert und nichts verändert.**
+**Stand:** 27. Dezember 2026, Phase 1. **Nur ein Plan. Es wurde nichts migriert und nichts verändert.**
 Die technischen Einzelheiten zu jedem Schlüssel stehen in
 [DATA_MIGRATION.md](../DATA_MIGRATION.md) vom 7.11.2026. Sie gelten weiter. Dieses Dokument bringt sie
 auf den Stand deines neuen Auftrags.
@@ -23,10 +23,10 @@ Liste fehlte.
 | Alt | Zeilen | Neu | Regel | Hinweis |
 |---|---|---|---|---|
 | `goals`, Kalender | 70 | **Termine**, ganztägig | Datum aus dem Schlüssel, Monat plus 1 | Alle 70 ohne Uhrzeit. Als Kalendereintrag angelegt, also bleibt es ein Termin |
-| `goals`, Tagesziele | 22 | **Aufgaben**, geplant für den Tag | erledigt bleibt erledigt | 12 liegen gebliebene kommen in die Inbox, nicht auf heute |
+| `goals`, Tagesziele | 22 | **Aufgaben**, geplant für den Tag | erledigt bleibt erledigt | 12 liegen gebliebene kommen als Aufgaben ohne Tag, nicht auf heute |
 | `goals` ohne Besitzer | 4 der 22 | zuerst nur **Archiv** | sichtbar machen, dann entscheidest du | Zeilen ohne Konto, vermutlich aus der Anfangszeit **[Annahme]** |
 | `kanban_tasks` | 8 | **Aufgaben**, geplant für den Wochentag | Text steckt als kleiner Datensatz im Feld | erledigt und Priorität bleiben erhalten |
-| `backlog_tasks` | 1 | **Inbox** | unverändert | fehlte in deiner Tabelle |
+| `backlog_tasks` | 1 | **Aufgabe** ohne Tag | unverändert | fehlte in deiner Tabelle |
 | `lists`, Matrix | 1 mit 4 Einträgen | **Aufgaben** mit Status | to do, up next, waiting, ideas werden Status | alle vier sind erledigt |
 | `lists`, eigene | 8 mit 63 Einträgen | **Listen** | Reihenfolge und Häkchen bleiben | je Liste entscheidest du: Liste oder Aufgaben |
 | `habits` | 10 | **Gewohnheiten** | Kennung wird übernommen | – |
@@ -71,7 +71,7 @@ Die Rechnung muss für jeden Bereich aufgehen:
 > gefunden = übernommen + Archiv + bewusst ausgelassen
 
 Stand heute wären das: 70 Termine · 18 Aufgaben aus Zielen plus 4 im Archiv · 8 Wochenaufgaben ·
-1 Inbox · 4 Matrix · 63 Listeneinträge in 8 Listen · 10 Gewohnheiten mit 4 Häkchen · 2 Notizen.
+1 ohne Tag · 4 Matrix · 63 Listeneinträge in 8 Listen · 10 Gewohnheiten mit 4 Häkchen · 2 Notizen.
 Schritte bleiben, wo sie sind.
 
 ## 6. Rückweg
