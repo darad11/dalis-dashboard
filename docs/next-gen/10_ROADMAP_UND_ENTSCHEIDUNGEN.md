@@ -163,9 +163,9 @@ dieselbe Prüfung. Für dich und einen kleinen Kreis ist das kein Hindernis. Vor
 brauchen Aussehen und Texte aber eine eigene Fassung. Das ist eine Einschätzung, keine Rechtsberatung.
 
 Quellen, abgerufen am 27.12.2026: Apple zu
-[TestFlight](https://developer.apple.com/help/app-store-connect/test-a-beta-version/testflight-overview),
-[internen Testern](https://developer.apple.com/help/app-store-connect/test-a-beta-version/add-internal-testers),
-[registrierten Geräten](https://developer.apple.com/help/account/register-devices/devices-overview) und
+[TestFlight](https://developer.apple.com/help/app-store-connect/test-a-beta-version/testflight-overview/),
+[internen Testern](https://developer.apple.com/help/app-store-connect/test-a-beta-version/add-internal-testers/),
+[registrierten Geräten](https://developer.apple.com/help/account/devices/devices-overview/) und
 [Eigenständigkeit, Regel 4.1](https://developer.apple.com/help/app-review/guideline-reference/4-1-prevent-copycat-rejection)
 · Expo zur [direkten Verteilung](https://docs.expo.dev/build/internal-distribution/).
 
