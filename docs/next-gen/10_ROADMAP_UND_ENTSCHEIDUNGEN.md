@@ -23,7 +23,7 @@ Tempo hängt an deinen Freigaben und am Versuch in Phase 3.
 |---|---|---|---|
 | **0** Research | Bestand, Vergleich, Technikvorschlag | – | 0, **fertig** |
 | **1** Produkt | die [Produktspezifikation](09_PRODUKTSPEZIFIKATION.md) und die private Bildschirm-Vorlage | – | 0, **fertig, wartet auf deine Freigabe** |
-| **2** Vorschau | eine klickbare Vorschau mit erfundenen Daten, zuerst am Mac, dann iPhone und iPad | Freigabe, privates Repository, Aufnahmen | 0 |
+| **2** Vorschau | eine klickbare Vorschau mit erfundenen Daten, für Mac, iPhone und iPad | Aufnahmen, Freigabe, privates Repository | 0 |
 | **3** Technik | Bauplan und ein erprobter Abgleich auf deinen Geräten | Freigabe, dazu ein eigenes Ja für den Versuch | 0 |
 | **4** Fundament | eine leere, aber echte App auf iPhone und im Web, mit Anmeldung und Abgleich | Freigabe | 0 |
 | **5** Kern | die benutzbare App: Heute, Aufgaben, Kalender, Erinnerungen, Assistent. Danach testen Freunde | Freigabe je Abschnitt, OpenAI-Konto | KI-Tests, wenige USD. Vor der Probewoche Apple, 99 USD im Jahr |
@@ -46,8 +46,8 @@ Diese Phase wird kürzer als geplant. Richtungen für Farbe, Schrift und Icon en
 vorgibt.
 
 1. Privates Repository anlegen. Vorlage, Aufnahmen und Messwerte ziehen dorthin um.
-2. Die zwölf bekannten Bildschirme am Mac klickbar nachbauen, mit erfundenen Daten.
-3. Deine Aufnahmen von iPhone und iPad ausmessen und dort ebenso nachbauen.
+2. Deine Aufnahmen ausmessen und die Vorlage damit vervollständigen.
+3. Alle bekannten Bildschirme klickbar nachbauen, für Mac, iPhone und iPad, mit erfundenen Daten.
 4. Die Zusätze aus [09, Abschnitt 5](09_PRODUKTSPEZIFIKATION.md) als Bild zeigen, bevor sie gebaut werden.
 
 Die Vorschau ist noch nicht die App: Sie speichert nichts und kennt keine KI. Farben, Maße, Symbole und Texte
@@ -171,26 +171,40 @@ Quellen, abgerufen am 27.12.2026: Apple zu
 
 ## 7. Aufnahmen, die noch fehlen
 
-Was nicht aufgenommen ist, wird nicht erfunden. Diese Ansichten des Vorbilds brauche ich:
+Was nicht aufgenommen ist, wird nicht erfunden. **Mein Vorschlag: zuerst die Aufnahmen, dann Phase 2.** Die
+Seite „Aufgaben“ und jede Handy-Ansicht fehlen noch ganz. Navigation, Formulare und die hellen Farben sind das
+Fundament. Kommen sie erst später dazu, wird ein Teil zweimal gebaut.
 
-| Nr. | Ansicht | Warum |
+### So gelingen sie
+
+1. **Screenshots statt langer Videos.** Ein Video speichert Farben gröber und wird schnell groß. Dein Video vom
+   27. Dezember dauert 10 Sekunden und hat 19 MB **[G]**.
+2. **Als PDF schicken,** je eines für iPhone, iPad und Mac. Einzeln geschickte Bilder kamen verkleinert an, im
+   PDF blieben sie in voller Größe **[G]**. Bilder von iPhone und iPad per AirDrop an den Mac, dort im Finder
+   alle auswählen, Rechtsklick, Schnellaktionen, „PDF erstellen“.
+3. **Vorher einstellen:** normale Schriftgröße und einen Fokus, damit keine privaten Mitteilungen im Bild sind.
+4. **Nur Testeinträge** zeigen, nichts Privates.
+5. **Nichts kaufen.** Was hinter einem Schloss liegt, lässt du weg. Pomodoro zeichne ich dann aus den
+   vorhandenen Bausteinen, und du siehst es vorher als Bild.
+6. **Lange Seiten** in zwei Bildern, oben und nach unten gescrollt.
+
+### Die Liste
+
+| Gerät | Design | Was |
 |---|---|---|
-| 1 | **iPhone:** Heute, Aufgaben, Assistent, Leben, ein Formular, eine Detailseite | bisher keine einzige Handy-Ansicht |
-| 2 | **iPad,** hoch und quer: dieselben Seiten | wie Nr. 1 |
-| 3 | **Aufgaben,** leer und gefüllt | Hauptseite, nie aufgenommen |
-| 4 | **Erinnerungen** und **Pomodoro** | nur als Kachel bekannt |
-| 5 | **Formulare** für Termin, Erinnerung, Notiz, Medikament, Ziel | nur Gewohnheit und Bibliothek bekannt |
-| 6 | **Helles Design** | Farben unbekannt |
-| 7 | ein **schmaleres Browserfenster** am Mac | zeigt, wie sich alles anpasst |
-| 8 | auf „Heute“ **einen Satz eingeben** und genehmigen | zeigt, wo die Antwort erscheint |
+| **iPhone** | dunkel | Heute, einmal auch mit offener Tastatur · Aufgaben · Assistent, Startseite und ein Gespräch mit Vorschlägen · Leben und jede Kachel einmal geöffnet · „+ Neu“ und jedes Formular · je eine Detailseite von Gewohnheit, Ziel, Notiz, Medikament und Buch · Einstellungen · „Entdecken“ |
+| **iPhone** | hell | Heute, Aufgaben, Assistent, Leben, Kalender, ein Formular |
+| **iPad,** quer | dunkel | Heute, Aufgaben, Assistent, Leben, Kalender, ein Formular, eine Detailseite |
+| **iPad,** hoch | dunkel | Heute, Aufgaben, Leben, Kalender |
+| **Mac** | dunkel | Aufgaben · Erinnerungen · Formulare für Termin, Erinnerung, Notiz, Medikament und Ziel · Detailseite von Ziel und Notiz · Bibliothek mit Einträgen · Einstellungen · „Entdecken“ · Tastaturkurzbefehle |
+| **Mac** | hell | Heute, Aufgaben, Assistent, Leben, Kalender, ein Formular |
+| **Mac,** schmales Fenster | dunkel | Heute, Leben |
 
-**Am schnellsten geht es so:** je eine Bildschirmaufnahme am iPhone und am iPad, in der du langsam durch alles
-gehst. Dann sehe ich auch die Bewegungen. Nimm nur Testeinträge auf, nichts Privates.
+**Dazu vier kurze Videos am iPhone,** je etwa 10 Sekunden: zwischen den vier Hauptseiten wechseln · „+ Neu“ und
+ein Formular öffnen und schließen · einen Eintrag abhaken · auf „Heute“ einen Satz eingeben und genehmigen.
 
-Einstellungen, Tastaturkurzbefehle, „Entdecken“, die „⋯“-Menüs, Verläufe, Widgets und einzelne Detailseiten
-genügen später.
-
-**Ohne die Aufnahmen** kann ich trotzdem anfangen: Die zwölf Bildschirme am Mac sind vollständig genug.
+**Wenn die Zeit knapp ist:** iPhone dunkel und Mac dunkel zuerst, der Rest kann nachkommen. Leere Ansichten,
+„⋯“-Menüs, Verläufe und Widgets genügen später.
 
 ## 8. Entscheidungen
 
@@ -263,7 +277,7 @@ Alle anderen gelten weiter, allen voran: parallel bauen, feste Kennungen, Backup
 | Risiko | Was wir dagegen tun |
 |---|---|
 | **Zu viel auf einmal.** Elf Module und fünf Plattformen | der Kern zuerst, danach Modul für Modul. Nach 5.8 ist die App auch ohne den Rest brauchbar |
-| **Fehlende Ansichten,** vor allem iPhone und iPad | Aufnahmen aus Abschnitt 7. Bis dahin beginnt die Vorschau am Mac |
+| **Fehlende Ansichten,** vor allem iPhone und iPad | zuerst die Aufnahmen aus Abschnitt 7, dann Phase 2. Was danach noch fehlt, bleibt offen |
 | **Zu nah am Vorbild für eine Veröffentlichung** | privates Repository, kleiner Testkreis, vor dem App Store eine eigene Fassung |
 | **Der Abgleich** verliert oder verdoppelt Einträge | Versuch vor dem Bau, Papierkorb, sichtbarer Stand |
 | **Falsche KI-Vorschläge** zerstören Vertrauen | Genehmigung vor dem Speichern, Prüfung im Code, Testreihe |

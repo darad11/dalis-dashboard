@@ -99,9 +99,9 @@ und Daten anderer Menschen beim Testen. Die ganze Liste mit Gegenmaßnahmen steh
 
 **Phase 2, die klickbare Vorschau.** Keine Kosten, nur erfundene Daten. Dafür brauche ich:
 
-1. deine Freigabe,
-2. ein neues, **privates** Repository, weil Vorlage und Aufnahmen nicht hierher gehören,
-3. die Aufnahmen von iPhone und iPad. Am Mac kann ich ohne sie beginnen.
+1. zuerst die Aufnahmen, Anleitung in [10, Abschnitt 7](10_ROADMAP_UND_ENTSCHEIDUNGEN.md),
+2. deine Freigabe,
+3. ein neues, **privates** Repository, weil Vorlage und Aufnahmen nicht hierher gehören.
 
 ## Kennzeichen in den Dokumenten
 
