@@ -4,7 +4,7 @@
 
 **So liest du die Tabellen**
 
-- **[S]** auf deinen Screenshots gesehen, **[I]** laut offizieller Alune-Seiten im Suchindex,
+- **[S]** auf deinen Aufnahmen gesehen, **[I]** laut offizieller Alune-Seiten im Suchindex,
   **[A]** Annahme.
 - **Fehlend** meint: fehlt heute in deinem Dashboard.
 - **In deiner App:** „gleich“ heißt wie in der Bildschirm-Vorlage. „offen“ heißt, das Aussehen wartet auf
@@ -18,14 +18,15 @@
 
 | Alune-Funktion | Beschreibung | Relevanter Workflow | Dali heute | Fehlend | In deiner App | Plattform | Prio |
 |---|---|---|---|---|---|---|---|
-| Gemeinsame Tagesansicht **[S]** | Termine, Aufgaben, Gewohnheiten, Medizin an einem Ort | öffnen, lesen, abhaken | Home mit getrennten Karten | gemeinsame, zeitlich geordnete Liste | gleich. Z9: Überfälliges oben in „Jederzeit“ | alle | P1 |
+| Gemeinsame Tagesansicht **[S]** | Termine, Aufgaben, Gewohnheiten, Medizin an einem Ort | öffnen, lesen, abhaken | Home mit getrennten Karten | gemeinsame, zeitlich geordnete Liste | gleich, am iPhone in einer Liste statt zwei Spalten. Überfälliges bleibt stehen. Z9: einzeln entscheiden | alle | P1 |
 | Zeitplan und Jederzeit **[S]** | mit Uhrzeit getrennt von ohne Uhrzeit | Uhrzeit geben, Eintrag wechselt die Seite | nein | ja | gleich | alle | P1 |
 | Tagesleiste **[S]** | Tage zum Wischen, heute in der Mitte | Tag antippen | nur im Kalender | ja | gleich | alle | P1 |
 | Filter je Art **[S]** | Arten ein- und ausblenden | ein Klick | nein | ja | gleich, Auswahl bleibt gespeichert | alle | P1 |
 | Erledigt einklappen **[S]** | erledigte Einträge am Ende | automatisch | teilweise | einheitlich | gleich | alle | P1 |
-| Vier Hauptpunkte und „Leben“ **[S]** | flache Navigation | Leiste oder Seitenleiste | sechs Abschnitte auf einer Seite | ja | gleich. Z16: Module ausblendbar | alle, am Handy offen | P1 |
+| Vier Hauptpunkte und „Leben“ **[S]** | flache Navigation | Leiste oder Seitenleiste | sechs Abschnitte auf einer Seite | ja | gleich, je Gerät anders angeordnet. Z16: Module ausblendbar | alle, am iPad offen | P1 |
 | „+ Neu“ überall **[S]** | Art wählen, Formular | manuelles Anlegen | mehrere Einzelfelder | ein gemeinsamer Einstieg | gleich | alle | P1 |
-| Rundgang **[S]** | fünf Schritte mit Beispielen | erster Start | nein | ja | gleich | alle | P2 |
+| Erster Start **[S]** | Name, Fragen, Aussehen, Beispiel, Rechte, Konto | einmal beim Einrichten | nein | ja | gleich, ohne Abo-Seite. Antworten bleiben auf dem Gerät | alle | P2 |
+| Rundgang **[S]** | fünf Schritte mit Beispielen | nach dem ersten Start | nein | ja | gleich | alle | P2 |
 | Funktionskatalog **[S]** | erklärt alle Funktionen | nachlesen | nein | ja | offen, nur der Knopf ist bekannt | alle | P2 |
 
 ## 2. Erfassen und KI
@@ -48,14 +49,14 @@
 
 | Alune-Funktion | Beschreibung | Relevanter Workflow | Dali heute | Fehlend | In deiner App | Plattform | Prio |
 |---|---|---|---|---|---|---|---|
-| Aufgaben **[A]** | Titel, Tag, Uhrzeit, Wiederholung, Wichtigkeit | anlegen, abhaken | fünf getrennte Aufgabenspeicher | ein gemeinsamer Bestand | offen. Z7: **geplant** und **fällig** getrennt. Z8: Dauer, Warten, Unteraufgaben, Projekt | alle | P1 |
-| Wiederholungen **[S]** | täglich usw. | einmal festlegen | nur in der Matrix | überall | offen, nur das Zeichen in der Zeile ist bekannt. Jede Ausführung einzeln verschiebbar | alle | P1 |
-| Monatskalender **[S]** | Raster und Tagesliste | Tag wählen | ja | – | gleich | alle | P1 |
+| Aufgaben **[S]** | nach Listen gruppiert, mit Tag, Uhrzeit, Wiederholung, Priorität, Alarm, Link, Notiz | anlegen, abhaken | fünf getrennte Aufgabenspeicher | ein gemeinsamer Bestand | gleich, am Mac offen. Z7: **geplant** und **fällig** getrennt. Z8: Dauer, Warten, Unteraufgaben, Projekt | alle | P1 |
+| Wiederholungen **[S]** | täglich usw. | einmal festlegen | nur in der Matrix | überall | Feld gleich, die Auswahl dahinter offen. Jede Ausführung einzeln verschiebbar | alle | P1 |
+| Monatskalender **[S]** | Raster, am Mac dazu die Tagesliste | Tag wählen | ja | – | gleich. Was ein Tipp auf einen Tag am Handy öffnet, ist offen | alle | P1 |
 | Tages- und Wochenansicht | bei Alune nicht gesehen | planen | Wochenboard ohne Uhrzeiten | ja | Z10 | alle | P1 |
-| Eigene farbige Kalender | bei Alune nicht gesehen | filtern | ja | – | Z11 | alle | P1 |
-| Erinnerungen **[S]** | Hinweis zur Uhrzeit | anlegen, erinnert werden | nein | ja | offen. Z13: Vorwarnung, später, Ruhezeiten | native Apps sicher, im Web eingeschränkt | P1 |
-| Apple-Kalender lesen und schreiben **[I]** | Termine beider Seiten | verbinden | nein | ja | offen. Zuerst nur lesen, dann ausgewählte Kalender schreiben | iPhone, iPad; Mac und Web über den Abgleich | P3 |
-| Apple-Erinnerungen **[I]** | Abgleich in der Bezahlversion | verbinden | nein | ja | erst nach dem Kalender entscheiden | iPhone, iPad | P4 |
+| Kalender und Farbe je Termin **[S]** | Auswahl im Formular | beim Anlegen wählen | ja | – | gleich. Z11: eigene Kalender anlegen, umbenennen, ausblenden | alle | P1 |
+| Erinnerungen **[S]** | zweite Ansicht derselben Aufgaben, mit Alarm | anlegen, erinnert werden | nein | ja | gleich, am Mac offen. Z13: Vorwarnung, später, Ruhezeiten | native Apps sicher, im Web eingeschränkt | P1 |
+| Apple-Kalender lesen und schreiben **[S]** | Termine beider Seiten | verbinden | nein | ja | gleich. Zuerst nur lesen, dann ausgewählte Kalender schreiben | iPhone, iPad; Mac und Web über den Abgleich | P3 |
+| Apple-Erinnerungen **[S]** | ihre Listen sind im Vorbild die Aufgabenlisten. Abgleich laut Alune in der Bezahlversion **[I]** | verbinden | nein | ja | Vorschlag: einmal übernehmen, später abgleichen, siehe [09, Abschnitt 17](09_PRODUKTSPEZIFIKATION.md) | iPhone, iPad | P3 |
 
 ## 4. Life-Module
 
@@ -63,12 +64,12 @@
 |---|---|---|---|---|---|---|---|
 | Gewohnheiten **[S]** | Ja/Nein, Menge, Tage, Wochen- und Monatsziel | anlegen, abhaken | Wochenraster mit Häkchen | Menge, Ziele, Erinnerung, Pause | gleich. Z18: Beginn, Ende, Pause, nachtragen | alle | P2 |
 | Serie und Jahreskarte **[S]** | Verlauf sichtbar | ansehen | Auswertung vorhanden | Jahreskarte | gleich, aus echten Einträgen berechnet | alle | P2 |
-| Ziele mit Meilensteinen **[S]** | Fortschritt in Prozent | Meilenstein abhaken | nein, „Goals“ sind Tagesaufgaben | ja | Liste gleich, Detail offen. Z19: echte Zahlen, verknüpfte Aufgaben | alle | P2 |
+| Ziele mit Meilensteinen **[S]** | Fortschritt in Prozent | Meilenstein abhaken | nein, „Goals“ sind Tagesaufgaben | ja | Liste und Formular gleich, Detailseite offen. Z19: echte Zahlen, verknüpfte Aufgaben | alle | P2 |
 | Tagebuch **[S]** | Text, Diktat, Suche, Export | schreiben, lesen | nein, nur Wochenrückblick | ja | gleich. Z20: Tags, freiwillig Stimmung und Energie | alle | P2 |
-| Notizen **[S]** | Titel, Text, Suche, Export | festhalten | nein | ja | Liste gleich, Editor offen. Z20: Tags, Verknüpfungen, Archiv | alle | P2 |
-| Medizin und Supplements **[S]** | Plan, Dosen, Protokoll | Einnahme abhaken | Supplements ohne Dosis | ja | gleich, Formular offen. Z21: Beginn, Ende, Pause; keine Empfehlungen | alle, Erinnerung nur nativ sicher | P2 |
+| Notizen **[S]** | Titel, Text, Suche, Export | festhalten | nein | ja | Liste und Editor gleich, Detailseite offen. Z20: Tags, Verknüpfungen, Archiv | alle | P2 |
+| Medizin und Supplements **[S]** | Plan, Dosen, Protokoll | Einnahme abhaken | Supplements ohne Dosis | ja | gleich. Z21: Beginn, Ende, Pause; keine Empfehlungen | alle, Erinnerung nur nativ sicher | P2 |
 | Bibliothek **[S]** | Bücher, Filme, Serien, Spiele, eigene Kategorien, Sterne | anlegen, bewerten | nein | ja | gleich, gefüllte Liste offen. Z22: Status, Fortschritt, Seiten, Zitate | alle | P2 |
-| Pomodoro **[S]** | kostenpflichtig **[I]** | starten | Timer mit Geräuschen, Mini-Fenster | Bezug zur Aufgabe, echte Historie | offen, ohne Schloss. Z23: Start aus einer Aufgabe, Verlauf | alle | P2 |
+| Pomodoro **[S]** | drei Längen, Ring, Aufgaben auswählen. Laut Alune kostenpflichtig **[I]** | starten | Timer mit Geräuschen, Mini-Fenster | Bezug zur Aufgabe, echte Historie | gleich, ohne Schloss, am Mac offen. Z23: Geräusche, Verlauf, Start aus einer Aufgabe | alle | P2 |
 | Suche **[S]** | je Modul | tippen | nein | ja | gleich. Z17: eine Suche über alles | alle | P2 |
 | Export **[S]** | PDF, Markdown, Text, CSV | teilen | Sicherung als JSON | je Modul | gleich. Z15: vollständige Sicherung | alle | P1 Sicherung, P2 Rest |
 
@@ -80,7 +81,7 @@
 | Live Activity **[I]** | laufende Anzeige | Fokus, Termin | nein | ja | offen | iPhone | P3 |
 | Siri und Kurzbefehle | bei Alune nicht bestätigt | „Füge hinzu …“ | Kurzbefehl für Schritte | ja | Z25: erfassen, ohne die App zu öffnen | iPhone, iPad, evtl. Mac | P3 |
 | Teilen-Menü | bei Alune nicht bestätigt | aus anderen Apps | nein | ja | Z25: wird zur Aufgabe ohne Tag oder zur Notiz | iPhone, iPad | P3 |
-| iPhone Duo **[I]** | eigene Ansichten offen und zu | auf- und zuklappen | im Browser umgesetzt | nativ | offen, keine verlorene Eingabe | iPhone Duo | P1 im Layout, P3 im Feinschliff |
+| iPhone Duo **[S]** | eigene Ansichten offen und zu | auf- und zuklappen | im Browser umgesetzt | nativ | gleich, hochkant geöffnet offen. Keine verlorene Eingabe | iPhone Duo | P1 im Layout, P3 im Feinschliff |
 | Mac-App **[I]** | Web-App im eigenen Fenster | Arbeit am Schreibtisch | nur Browser | ja | gleich, siehe [04](04_ARCHITEKTUR.md) | Mac | P1 als Web, Ausbau später |
 | Offline **[I]** | mobil ja, Web nein | unterwegs | ja, zuerst im Gerät | – | bleibt erhalten, auch im Web | alle | P1 |
 | Tastaturkürzel **[S]** | Übersicht vorhanden, Inhalt unbekannt | schnell bedienen | einige | Befehlssuche | offen. Dazu ein Schnellbefehl für alles | Web, Mac, iPad | P1 |
@@ -97,9 +98,9 @@ Alune hat dafür kein sichtbares Gegenstück. Nichts davon wird ersatzlos gestri
 | Wochenboard | **umbauen** | Z10: Wochenansicht im Kalender | P1 |
 | Weekly Review | **behalten** | Z24: Kachel „Wochenrückblick“ | P2 |
 | Österreichische Feiertage | **behalten** | Z12: Kalender | P1 |
-| Eigene Listen | **behalten** | Z24: Kachel „Listen“, Ziel je Liste wählst du | P2 |
+| Eigene Listen | **behalten** | Vorschlag: als Aufgabenlisten wie im Vorbild, siehe [09, Abschnitt 17](09_PRODUKTSPEZIFIKATION.md) | P2 |
 | Unerledigtes rückt nach | **umbauen** | Z9: nichts verschwindet, aber du entscheidest | P1 |
-| Wetter | **parken** | neben der Begrüßung steht im Vorbild ein Symbol. Ob es das Wetter zeigt, ist offen | P4 |
+| Wetter | **parken** | das Symbol neben der Begrüßung zeigt im Vorbild die Tageszeit, nicht das Wetter | P4 |
 | Fokus-Timer als Mini-Fenster, Geräusche | **behalten** | Z23: Pomodoro | P2 / P4 |
 | Wasser, Makros, Training, Maße, Rekorde | **parken** | Daten sichern, Modul nur bei Bedarf | P4 |
 | Löschen durch Wischen, Ziehen und Ablegen | **behalten** | Bedienung am Touchgerät und Desktop | P1 |

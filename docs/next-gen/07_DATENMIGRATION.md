@@ -28,7 +28,7 @@ Liste fehlte.
 | `kanban_tasks` | 8 | **Aufgaben**, geplant für den Wochentag | Text steckt als kleiner Datensatz im Feld | erledigt und Priorität bleiben erhalten |
 | `backlog_tasks` | 1 | **Aufgabe** ohne Tag | unverändert | fehlte in deiner Tabelle |
 | `lists`, Matrix | 1 mit 4 Einträgen | **Aufgaben** mit Status | to do, up next, waiting, ideas werden Status | alle vier sind erledigt |
-| `lists`, eigene | 8 mit 63 Einträgen | **Listen** | Reihenfolge und Häkchen bleiben | je Liste entscheidest du: Liste oder Aufgaben |
+| `lists`, eigene | 8 mit 63 Einträgen | **Aufgabenlisten**, Vorschlag | Reihenfolge und Häkchen bleiben | endgültig mit [09, Abschnitt 17](09_PRODUKTSPEZIFIKATION.md), Frage P7 |
 | `habits` | 10 | **Gewohnheiten** | Kennung wird übernommen | – |
 | `settings`, Häkchen | 4 Häkchen | **Gewohnheitsprotokoll** | Position wird zur richtigen Gewohnheit aufgelöst | du bestätigst die vier Zuordnungen |
 | `notes`, Rückblick | 1 | **Wochenrückblick** | Woche bleibt | – |
@@ -117,7 +117,7 @@ folgt vor der Migration die vollständige Sicherung.
 | Nr. | Frage | Mein Vorschlag |
 |---|---|---|
 | D8 | 70 Kalendereinträge: Termine oder Aufgaben? | Termine, einzelne kannst du umstellen |
-| D9 | Ziel jeder eigenen Liste | erst in der Vorschau entscheiden |
+| D9 | Ziel jeder eigenen Liste | je Liste eine Aufgabenliste, einzelne kannst du auslassen |
 | D10 | Maße, Rekorde, Health Hub | Archiv |
 | D11 | Fokus-Historie von den Geräten | Archiv, kein Import |
 

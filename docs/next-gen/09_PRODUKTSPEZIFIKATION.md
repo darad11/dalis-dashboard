@@ -71,8 +71,8 @@ Diese Situationen muss die App gut können:
 5. **Name, Logo, Schrift, Farben und Texte** liegen je an einer zentralen Stelle. So bleiben spätere
    Änderungen klein.
 6. **Fehler werden nicht nachgebaut.** Eine Nachricht im Gespräch erscheint nicht doppelt. Eine Uhrzeit
-   zu einer vorhandenen Aufgabe erzeugt keine zweite. Das Schloss am Pomodoro entfällt, weil bei uns
-   nichts kostet.
+   zu einer vorhandenen Aufgabe erzeugt keine zweite. Nichts springt beim Scrollen, nichts ist angeschnitten,
+   alle Texte sind deutsch. Das Schloss am Pomodoro und die Abo-Seite entfallen, weil bei uns nichts kostet.
 7. **Änderungswünsche kommen einzeln.** Jede Änderung zeigt vorher und nachher und wird erst nach
    deinem Ja gebaut.
 
@@ -89,7 +89,7 @@ zunächst. **Jeden davon kannst du als Zusatz zurückholen.**
 | eigene Filter für Erinnerungen und Gesundheit | vier Filter: Gewohnheiten, Termine, Aufgaben, Medizin |
 | Zeichen für überfällige Tage in der Tagesleiste | kein Zeichen. Überfälliges steht in „Jederzeit“, siehe Z9 |
 | Wochen- und Monatsübersicht der Gewohnheiten | eine Karte mit dem ganzen Jahr |
-| Lebensbereiche beim ersten Start auswählen | Rundgang in fünf Schritten. Die Auswahl liegt in den Einstellungen, siehe Z16 |
+| Lebensbereiche beim ersten Start auswählen | der erste Start fragt nach Name, Denkweise und Ziel, nicht nach Bereichen. Die Auswahl liegt in den Einstellungen, siehe Z16 |
 | eigenständige Gestaltung, mehrere Richtungen zur Wahl | die Vorlage, mit deinem Namen, Logo und deiner Schrift |
 
 ## 4. Navigation
@@ -105,12 +105,16 @@ Leben         neun Kacheln
 immer da      + Neu
 ```
 
-- **Großer Bildschirm: gleich.** Seitenleiste mit den vier Hauptpunkten und acht Modulen. Erinnerungen
-  gibt es wie im Vorbild nur als Kachel.
-- **iPhone und iPad: offen.** Sie folgen den Apps des Vorbilds, sobald Aufnahmen da sind.
+- **Mac und aufgeklapptes iPhone Duo: gleich.** Seitenleiste mit den vier Hauptpunkten und acht Modulen.
+  Erinnerungen gibt es wie im Vorbild nur als Kachel.
+- **iPhone: gleich.** Eine Leiste unten mit den vier Hauptpunkten, in der Mitte „+“. Die Module liegen unter
+  „Leben“.
+- **iPhone Duo zugeklappt: gleich.** Dieselbe Leiste steht senkrecht am rechten Rand, „+“ sitzt darüber.
+- **iPad: offen,** bis Aufnahmen da sind.
 - **Zusatz:** Weitere Kacheln stehen nach den neun vorhandenen. In die Seitenleiste kommen sie nur, wenn
   du sie dort anheftest.
-- **Einstellungen: offen.** Auf den Aufnahmen ist nicht zu sehen, wo sie liegen.
+- **Einstellungen: offen.** Am iPhone führt vermutlich das Zahnrad auf „Leben“ dorthin. Geöffnet ist es auf
+  keiner Aufnahme.
 - **Tastatur: offen.** Das Vorbild hat eine Übersicht der Kurzbefehle, ihr Inhalt fehlt mir noch. Als
   Zusatz kommen dazu: `⌘K` Suche und Befehle, `⌘↵` genehmigen, Leertaste abhaken.
 
@@ -125,30 +129,30 @@ du es. Nur Z1, Z3 und Z15 bleiben, weil dein Auftrag dort keine Ausnahme zuläss
 | Z2 | KI kennt alle freigegebenen Bereiche, auch Bibliothek, Notizen, Ziele, Tagebuch | Auftrag | gleiche Karten, mehr Arten | 5, 6 |
 | Z3 | Prüfung auf Vorhandenes, Vorher und Nachher | Auftrag | zweite Zeile der Karte | 5 |
 | Z4 | Zustimmung je Bereich, Anbieter, Modell und Verbrauch sichtbar | Auftrag | Einstellungen | 5 |
-| Z5 | Texte von der KI ordnen lassen | Auftrag | Menüpunkt bei Tagebuch und Notizen | 6 |
+| Z5 | Texte von der KI ordnen lassen | Auftrag | im Editor von Tagebuch und Notizen. Das Vorbild hat dort einen Knopf mit Funken, vielleicht genau dafür. Aufgenommen ist er nicht | 6 |
 | Z6 | Gedächtnis der KI | Auftrag | Einstellungen, zu Beginn aus | 6 |
 | Z7 | „geplant“ und „fällig“ getrennt | Auftrag | Feld „Fällig bis“ | 5 |
-| Z8 | Status, Dauer, Unteraufgaben, Projekt, Bereich, Tags, Links | Auftrag | zugeklappte Gruppe „Weitere Angaben“ am Ende des Formulars | 5, Anhänge 6 |
-| Z9 | Überfälliges bleibt sichtbar | Auftrag | oben in „Jederzeit“ | 5 |
-| Z10 | Tages- und Wochenansicht im Kalender | Auftrag | kleines Menü beim Tippen auf den Monatsnamen | 5 |
-| Z11 | eigene farbige Kalender | Auftrag, heute vorhanden | Feld „Kalender“, Farbe am Eintrag | 5 |
+| Z8 | Status, Dauer, Unteraufgaben, Projekt, Bereich, Tags | Auftrag | zugeklappte Gruppe „Weitere Angaben“ am Ende des Formulars | 5, Anhänge 6 |
+| Z9 | Überfälliges einzeln entscheiden: heute, anderer Tag, ohne Tag, nicht mehr nötig | Auftrag | Menü am Eintrag. Dass es stehen bleibt, zeigt das Vorbild am iPhone schon | 5 |
+| Z10 | Tages- und Wochenansicht im Kalender | Auftrag | kleines Menü beim Tippen auf den Monatsnamen, außer das Menü „⋯“ des Vorbilds bietet sie schon | 5 |
+| Z11 | eigene Kalender anlegen, umbenennen, ausblenden | Auftrag, heute vorhanden | Einstellungen. Kalender und Farbe je Termin hat das Vorbild schon | 5 |
 | Z12 | österreichische Feiertage | heute vorhanden | eigene Zeile im Kalender | 5 |
-| Z13 | Vorwarnung, „später erinnern“, Ruhezeiten | Auftrag | an der Mitteilung und in den Einstellungen | 5 |
+| Z13 | Vorwarnung, „später erinnern“, Ruhezeiten | Auftrag | im vorhandenen Feld „Alarm“, an der Mitteilung und in den Einstellungen | 5 |
 | Z14 | Rückgängig und Papierkorb | mein Vorschlag | kurzer Hinweis über der Eingabeleiste, Papierkorb in den Einstellungen | 5 |
 | Z15 | vollständige Sicherung, Export, Konto löschen | Auftrag | Einstellungen | 5 |
 | Z16 | Module ein- und ausblenden | Auftrag | Einstellungen | 5 |
-| Z17 | Suche über alles | mein Vorschlag | `⌘K`, Platz am iPhone offen | 6 |
+| Z17 | Suche über alles | mein Vorschlag | `⌘K`, am iPhone siehe P6 | 6 |
 | Z18 | Gewohnheiten: Beginn, Ende, Pause, Archiv, nachtragen | Auftrag | Formularende und Menü „⋯“ | 6 |
 | Z19 | Ziele: Fortschritt aus echten Zahlen, verknüpfte Aufgaben, nächster Schritt, Verlauf, Archiv | Auftrag | weitere Karten am Ende der Detailseite | 6 |
 | Z20 | Tagebuch und Notizen: Tags, Verknüpfungen, Archiv, freiwillig Stimmung und Energie | Auftrag | unter dem Text oder hinter dem vorhandenen Reglerknopf | 6 |
 | Z21 | Medizin: Beginn, Ende, Pause, Archiv, „ausgelassen“ | Auftrag | Formularende und Menü „⋯“ | 6 |
 | Z22 | Bibliothek: Urheber, Cover, Status, Beginn, Abschluss, Fortschritt, Seiten, Lesesitzungen, Zitate, Favorit | Auftrag | weitere Karten unter den Sternen | 6 |
-| Z23 | Pomodoro: Start aus einer Aufgabe, Geräusche, Verlauf | Auftrag, heute vorhanden | offen | 6 |
-| Z24 | Projekte, Listen, Schritte, Wochenrückblick | Auftrag, heute vorhanden | vier weitere Kacheln | 6 |
+| Z23 | Pomodoro: Geräusche, Verlauf, Start aus einer Aufgabe | Auftrag, heute vorhanden | in den Timer-Einstellungen, am Ende der Seite und im Menü der Aufgabe | 6 |
+| Z24 | Projekte, Listen, Schritte, Wochenrückblick | Auftrag, heute vorhanden | weitere Kacheln. Projekte und Listen siehe P7 | 6 |
 | Z25 | Siri, Teilen-Menü, Apple Health | Auftrag | außerhalb der App | 7 |
 
-Widgets, Live-Anzeige und Apple Kalender sind keine Zusätze. Das Vorbild hat sie laut Hersteller auch. Sie
-kommen in Phase 7 und sind **offen**, bis es Aufnahmen gibt.
+Apple Kalender, Apple Erinnerungen, Widgets und Live-Anzeige sind keine Zusätze, das Vorbild hat sie auch. Sie
+kommen in Phase 7. Widgets und Live-Anzeige sind **offen**, bis es Aufnahmen gibt.
 
 ## 6. Kern, Assistent und Module
 
@@ -167,15 +171,18 @@ Ausblenden **löscht nichts**. Der Kern kommt zuerst, danach Modul für Modul, s
 
 ### 7.1 Heute
 
-**Gleich:** Datum, Begrüßung, Tagesleiste zum Wischen, vier Filter, zwei Spalten „Zeitplan“ und
-„Jederzeit“, „Erledigt“ zum Einklappen, Eingabeleiste mit Mikrofon.
+**Gleich:** Datum, Begrüßung mit einem Zeichen für die Tageszeit, Tagesleiste zum Wischen, vier Filter,
+„Erledigt“ zum Einklappen, Eingabeleiste mit Mikrofon. Am Mac und am aufgeklappten Duo zwei Spalten,
+„Zeitplan“ und „Jederzeit“. Am iPhone und am zugeklappten Duo eine Liste: zuerst alles ohne Uhrzeit, danach der
+Zeitplan.
 
 | Eintrag | Wo er steht |
 |---|---|
 | Termin, Aufgabe, Gewohnheit oder Einnahme **mit** Uhrzeit | Zeitplan, nach Uhrzeit |
 | dasselbe **ohne** Uhrzeit | Jederzeit: Wichtiges zuerst, sonst in der Reihenfolge des Anlegens. So wirkt es auf den Aufnahmen |
 | ganztägiger Termin | Zeitplan, ganz oben. **offen** |
-| überfällige Aufgabe | Jederzeit, ganz oben, nur am heutigen Tag. **Zusatz** |
+| überfällige Aufgabe | Jederzeit, nur am heutigen Tag, ohne besonderes Zeichen. So ist es auf deiner iPhone-Aufnahme. Am frisch eingerichteten Duo fehlt sie, siehe P2 |
+| Aufgabe ohne Tag | nur auf der Seite „Aufgaben“ |
 | Erledigtes | unter „Erledigt“, durchgestrichen |
 
 **Fertig, wenn**
@@ -188,17 +195,23 @@ Ausblenden **löscht nichts**. Der Kern kommt zuerst, danach Modul für Modul, s
 
 ### 7.2 Aufgaben
 
-**Aussehen: offen.** Von dieser Seite gibt es keine Aufnahme. Was Aufgaben können, steht fest:
+**Gleich,** aufgenommen am iPhone und am Duo. Die Aufgaben stehen nach **Listen** gruppiert. Jede Liste hat eine
+Farbe, eine Anzahl und ein eigenes „+“ und lässt sich zuklappen. Listen kannst du anlegen und neu sortieren. Am
+Ende steht „Erledigt“. Am aufgeklappten Duo sind es zwei Spalten. **offen:** dieselbe Seite am Mac und die
+Detailseite einer Aufgabe.
 
 | Angabe | Pflicht | Vorgabe | Herkunft |
 |---|---|---|---|
 | Titel | ja | leer | gleich |
-| Tag | nein | der gewählte Tag, wenn du aus „Heute“ anlegst. Sonst leer | gleich |
+| Notiz, Link | nein | leer | gleich |
+| Tag | nein | leer. Mein Vorschlag: der gewählte Tag, wenn du aus „Heute“ anlegst | gleich |
 | Uhrzeit | nein | leer, die App erfindet keine | gleich |
-| Wiederholung, wichtig | nein | aus | gleich |
+| Wiederholung, Alarm | nein | aus | gleich |
+| Liste | nein | deine Standardliste | gleich |
+| Priorität in drei Stufen | nein | keine | gleich |
 | Fällig bis | nein | leer | Zusatz |
 | Status: offen, als Nächstes, wartet, Idee, erledigt | nein | offen | Zusatz, deine heutige Matrix |
-| Notiz, Unteraufgaben, Dauer, Projekt, Bereich, Tags, Links | nein | leer | Zusatz |
+| Unteraufgaben, Dauer, Projekt, Bereich, Tags | nein | leer | Zusatz |
 
 - **Tag** heißt: Ich mache es am. **Fällig bis** heißt: Es muss fertig sein bis. Ändert sich das eine,
   bleibt das andere, wie es ist.
@@ -207,16 +220,19 @@ Ausblenden **löscht nichts**. Der Kern kommt zuerst, danach Modul für Modul, s
 - **Überfällig** ist, was offen ist und dessen Tag oder Frist vorbei ist. Nichts wandert von allein. Du
   wählst je Eintrag: heute, anderer Tag, ohne Tag, nicht mehr nötig.
 - Ohne Tag und ohne Frist steht eine Aufgabe nur auf der Aufgabenseite.
-- Suchen, filtern und sortieren nach Status, Frist, Projekt und Wichtigkeit. **Zusatz**, soweit das Vorbild es
+- Suchen, filtern und sortieren nach Status, Frist, Projekt und Priorität. **Zusatz**, soweit das Vorbild es
   nicht hat. Anhänge kommen erst in Phase 6, weil sie eigenen Speicher brauchen.
+- **Apple Erinnerungen:** Im Vorbild sind die Listen die aus Apple Erinnerungen. Bei uns sind es zuerst eigene.
+  Wann die von Apple dazukommen, klärt P8.
 
 **Fertig, wenn** dieselbe Aufgabe in Aufgaben, Heute und Kalender identisch ist und keine Aufgabe je eine
 Uhrzeit bekommt, die du nicht gesetzt hast.
 
 ### 7.3 Kalender
 
-**Gleich:** Monatsraster ab Montag, Einträge je Tag, daneben der gewählte Tag nach Arten gruppiert,
-dieselben vier Filter wie auf „Heute“, Sprung zurück zu heute.
+**Gleich:** Monatsraster ab Montag, Einträge je Tag, am Mac daneben der gewählte Tag nach Arten gruppiert,
+dieselben vier Filter wie auf „Heute“, Sprung zurück zu heute. **offen:** was ein Tipp auf einen Tag am iPhone
+öffnet und was im Menü „⋯“ steht.
 
 **Zusatz:** Ein Tipp auf den Monatsnamen öffnet ein kleines Menü mit Monat, Woche, Tag. Eigene Kalender
 mit Farbe und Filter. Feiertage aus der heutigen, getesteten Logik. Am Mac lassen sich Einträge auf
@@ -227,8 +243,7 @@ einen anderen Tag ziehen.
 - **Apple Kalender** kommt in Phase 7. Du wählst, welche Kalender gezeigt und welche beschrieben werden.
   Zuerst nur lesen. Jeder Apple-Termin behält seine eigene Kennung und wird nie als neuer Termin
   zurückgeschrieben. Das verhindert Dubletten und Schleifen. Im Web und am Mac siehst du, was dein
-  iPhone abgeglichen hat, mit Zeitpunkt. Ob danach Listen aus Apple Erinnerungen dazukommen, entscheidest du,
-  wenn der Kalender läuft.
+  iPhone abgeglichen hat, mit Zeitpunkt. Für Apple Erinnerungen gelten dieselben Regeln, siehe P8.
 
 **Fertig, wenn**
 
@@ -238,13 +253,15 @@ einen anderen Tag ziehen.
 
 ### 7.4 Erinnerungen
 
-**Aussehen: offen.** Bekannt sind nur die Kachel und der Menüpunkt „Neue Erinnerung“. Eine „Neue Aufgabe“
-gibt es im Menü nicht. Im Gespräch nennt das Vorbild dieselbe Sache einmal Aufgabe und einmal Erinnerung.
-Vermutlich ist beides dort dasselbe.
+**Gleich,** aufgenommen am iPhone: vier Kacheln Heute, Geplant, Alle und Erledigt, je mit Anzahl, darunter deine
+Listen. **offen:** die Seite am Mac.
 
-**Mein Vorschlag, der dazu passt:** Eine Erinnerung ohne Bezug ist eine Aufgabe mit Mitteilung.
-Alle anderen Erinnerungen hängen an ihrem Termin, ihrer Gewohnheit oder ihrer Einnahme. So entsteht
-nichts doppelt.
+**Deine Aufnahme klärt eine alte Frage.** „Aufgaben“ und „Erinnerungen“ zeigen dieselben Listen mit denselben
+Anzahlen. Es ist also ein Bestand mit zwei Ansichten. Darum gibt es im Menü nur „Neue Erinnerung“ und keine
+„Neue Aufgabe“.
+
+**So bauen wir es auch:** Eine Erinnerung ist eine Aufgabe, auf Wunsch mit Alarm. Andere Mitteilungen hängen an
+ihrem Termin, ihrer Gewohnheit oder ihrer Einnahme. So entsteht nichts doppelt.
 
 - Einmalig oder wiederkehrend. Zusatz: Vorwarnung, Ruhezeiten, „später“ in 10 Minuten, heute Abend oder
   morgen.
@@ -260,20 +277,23 @@ Neustart, und keine doppelt.
 
 ### 7.5 „+ Neu“ und die Formulare
 
-**Gleich:** Das Menü mit sechs Arten und das Fenster mit „Abbrechen“ links und „Speichern“ rechts.
+**Gleich:** Das Menü mit sechs Arten am Mac und fünf am iPhone. Medikamente legst du am iPhone im Modul an. Das
+Fenster hat „Abbrechen“ links und „Speichern“ oder „Hinzufügen“ rechts. Alle Formulare sind aufgenommen. Von den
+Auswahlmenüs dahinter fehlen noch einige.
 
 | Formular | Angaben | Pflicht | Zusatz am Ende | Aufnahme |
 |---|---|---|---|---|
-| Termin | Titel, Tag, ganztägig, Beginn, Ende, Wiederholung, Erinnerung, Ort, Notiz | Titel, Tag | Kalender | offen |
-| Erinnerung und Aufgabe | Titel, Tag, Uhrzeit, Wiederholung, wichtig | Titel | fällig bis, weitere Angaben | offen |
-| Gewohnheit | Name, Beschreibung, Kategorie, Ja/Nein oder Menge, Zeitplan, Tage, Erinnerung, verknüpftes Ziel | Name | Beginn, Ende | teilweise da |
-| Notiz | Titel, Text | Titel oder Text | Kategorie, Tags, Verknüpfung | offen |
+| Termin | Titel, Ort, ganztägig, Beginn, Ende, Wiederholung, Kalender, Farbe, Priorität, Alarm, Link, Notiz | Titel | – | da |
+| Erinnerung und Aufgabe | Titel, Notiz, Link, Tag, Uhrzeit, Wiederholung, Liste, Priorität, Alarm | Titel | fällig bis, weitere Angaben | da |
+| Gewohnheit | Name, Beschreibung, Kategorie, Ja/Nein oder Menge, Zeitplan, Tage, Erinnerung, verknüpftes Ziel | Name | Beginn, Ende | da |
+| Notiz | Titel, Text | Titel oder Text | Kategorie, Tags, Verknüpfung | da |
 | Tagebuch | Titel, Text | Text | Stimmung, Energie, Tags | da |
-| Medikament | Name, Art, Dosierung, Tage, Uhrzeiten, Notiz | Name | Beginn, Ende | offen |
-| Ziel | Titel, Kategorie, Beschreibung, Meilensteine, Zieltermin | Titel | Beginn, verknüpfte Aufgaben | offen |
+| Medikament | Name, Art, Tage, Dosen mit Bezeichnung, Uhrzeit und Dosierung | Name | Beginn, Ende, Notiz | da |
+| Ziel | Titel, Beschreibung, Kategorie, Frist, Status | Titel | Beginn, verknüpfte Aufgaben | da |
 | Bibliothek | Titel, Notizen, Kategorie, Zeitplan | Titel | siehe Z22 | da |
 
-Die Angaben bei „offen“ stammen aus deinem Auftrag. Zeigt deine Aufnahme andere, gelten diese.
+Die Angaben stammen jetzt aus deinen Aufnahmen. Was dein Auftrag darüber hinaus verlangt, steht als Zusatz am
+Ende.
 
 - „Speichern“ geht erst, wenn das Pflichtfeld gefüllt ist.
 - „Abbrechen“ verwirft. Schließt sich das Fenster ungewollt, etwa beim Falten oder bei einem Absturz, ist
@@ -330,8 +350,10 @@ und erinnere mich bitte jeden Sonntag daran, meine Woche zu planen.“
 | Gewohnheit | Training, dreimal pro Woche, ab Montag | keine Wochentage festlegen |
 | Erinnerung | Woche planen, jeden Sonntag. **Frage: Um wie viel Uhr?** | keine Uhrzeit raten |
 
-**Gleich:** die Karten, darunter „Abbrechen“ und „Genehmigen“, und dasselbe Feld zum Nachbessern.
-**offen:** wohin die Eingabe auf „Heute“ führt, ins Gespräch oder in ein eigenes Fenster.
+**Gleich:** die Karten, darunter „Abbrechen“ und „Genehmigen“, und dasselbe Feld zum Nachbessern. Während der
+Assistent nachdenkt, kannst du abbrechen.
+**offen:** wie die Karten am iPhone aussehen, und wohin die Eingabe auf „Heute“ führt, ins Gespräch oder in ein
+eigenes Fenster.
 **Zusatz:** Eine Karte antippen öffnet sie zum Ändern. Papierkorb oder Wischen nimmt sie heraus.
 „Genehmigen“ speichert, was übrig ist. Fehlt etwas Wichtiges, bleibt diese eine Karte offen, bis die Frage
 beantwortet ist.
@@ -393,13 +415,16 @@ oder Monatsziel. Detailseite mit Serie, längster Serie, Prozentwert, letzter Ak
 
 Lücken sind Lücken. Kein Rot, keine Mahnung. Nachtragen ist jederzeit möglich.
 
+**offen:** Wo du bei Wochen- und Monatsziel die Anzahl einträgst. Auf den Aufnahmen gibt es kein Feld dafür.
+Mein Vorschlag: ein Feld „Wie oft?“ aus den vorhandenen Bausteinen.
+
 **Fertig, wenn** Umbenennen, Ändern oder Löschen den bisherigen Verlauf nicht verändert. Ein neuer Zeitplan
 gilt ab dem Tag der Änderung.
 
 ### 9.2 Ziele
 
-**Gleich:** Auswahl nach Status und Kategorie, Karten mit Prozent, Balken und Meilensteinen. **offen:**
-Detailseite und Formular.
+**Gleich:** Auswahl nach Status und Kategorie, Karten mit Prozent, Balken und Meilensteinen, das Formular.
+**offen:** die Detailseite. Dort kommen vermutlich die Meilensteine dazu, im Formular stehen sie nicht.
 
 Fortschritt ist der Anteil erledigter Meilensteine. **Zusatz:** stattdessen eine echte Zahl, zum Beispiel
 deine Schritte. Deine Step Challenge wird das erste Ziel dieser Art.
@@ -410,7 +435,7 @@ Was ist der nächste Schritt?
 ### 9.3 Tagebuch
 
 **Gleich:** Liste mit Suche, ruhiger Editor mit Mikrofon, Rückgängig und Wiederholen, Weitergeben als PDF,
-Markdown, Text und Tabelle. **offen:** was der Reglerknopf öffnet.
+Markdown, Text und Tabelle. **offen:** was die Knöpfe mit den Funken und den Reglern öffnen.
 
 Stimmung und Energie sind freiwillig. Eine eigene Sperre mit Face ID ist möglich. Der Zugriff der KI ist
 zu Beginn aus.
@@ -419,7 +444,7 @@ zu Beginn aus.
 
 ### 9.4 Notizen
 
-**Gleich:** wie das Tagebuch, mit eigenem Bereich. **offen:** Editor und Detailseite.
+**Gleich:** wie das Tagebuch, mit eigenem Bereich und demselben Editor. **offen:** die Detailseite.
 
 **Eine Notiz wird nie von selbst zum Tagebucheintrag.** Zusatz: verknüpfbar mit Aufgabe, Projekt, Ziel.
 
@@ -449,8 +474,10 @@ dem Speichern.
 
 ### 9.7 Pomodoro
 
-**Aussehen: offen.** Fokus und Pausen mit eigenen Längen. Vorgabe wie heute: 25, 5 und 15 Minuten. Zusatz:
-Start aus einer Aufgabe, Geräusche, Tages- und Wochenauswertung aus echten Sitzungen.
+**Gleich,** aufgenommen am iPhone und am Duo: Fokus, kurze und lange Pause, ein Ring mit der Zeit, Starten und
+Zurücksetzen, Aufgaben auswählen, dazu Einstellungen für die Längen und den Endton. Vorgabe wie heute: 25, 5
+und 15 Minuten. **offen:** die Seite am Mac. **Zusatz:** Geräusche, Tages- und Wochenauswertung aus echten
+Sitzungen, Start aus einer Aufgabe.
 
 **Fertig, wenn** der Timer Neustart, Falten und Gerätewechsel übersteht, weil die Startzeit gespeichert ist
 und kein laufender Zähler.
@@ -459,7 +486,8 @@ und kein laufender Zähler.
 
 - **Projekte:** Bereiche wie Arbeit oder Familie legst du selbst an. Projekte gehören zu einem Bereich.
   Zwei Ebenen, mehr nicht. Keine fest eingebauten Beispiele.
-- **Listen:** einfache Häkchenlisten wie heute, etwa zum Einkaufen.
+- **Listen:** einfache Häkchenlisten wie heute, etwa zum Einkaufen. Mein Vorschlag: als Aufgabenlisten, siehe
+  P7.
 - **Schritte:** Dein Kurzbefehl läuft weiter. Tagesziel, Jahresziel und Jahreskarte bleiben. Eine direkte
   Verbindung zu Apple Health gibt es **noch nicht**, sie ist für Phase 7 geplant.
 - **Wochenrückblick:** echte Zahlen der Woche, dazu dein Text.
@@ -472,13 +500,14 @@ Was die App speichert und wie es zusammenhängt. Die technische Umsetzung folgt 
 
 | Gruppe | Ding | Wichtigste Angaben | Gehört zu |
 |---|---|---|---|
-| **Planen** | Aufgabe | Titel, Notiz, Tag, Uhrzeit, fällig bis, wichtig, Status, Dauer, erledigt am | Projekt oder Bereich, freiwillig |
+| **Planen** | Aufgabe | Titel, Notiz, Link, Tag, Uhrzeit, Alarm, Priorität, fällig bis, Status, Dauer, erledigt am | Aufgabenliste. Freiwillig Projekt oder Bereich |
+| | Aufgabenliste | Name, Farbe, Reihenfolge | – |
 | | Unteraufgabe | Titel, Reihenfolge, erledigt am | Aufgabe |
-| | Termin | Titel, Beginn, Ende, ganztägig, Ort, Notiz | Kalender |
+| | Termin | Titel, Beginn, Ende, ganztägig, Ort, Farbe, Priorität, Alarm, Link, Notiz | Kalender |
 | | Kalender | Name, Farbe, sichtbar, Herkunft: eigen oder Apple | – |
 | | Wiederholung | Muster, Beginn, Ende | Aufgabe oder Termin |
 | | Ausnahme | Tag, ausgelassen oder verschoben auf | Wiederholung |
-| | Erinnerung | Zeitpunkt oder Abstand, zuletzt gemeldet | Aufgabe, Termin, Gewohnheit, Medikament |
+| | Mitteilung, im Formular „Alarm“ | Zeitpunkt oder Abstand, zuletzt gemeldet | Aufgabe, Termin, Gewohnheit, Medikament |
 | **Ordnen** | Bereich, Projekt | Name, Farbe, archiviert | Projekt gehört zu einem Bereich |
 | | Verknüpfung | von, nach | zwei beliebige Einträge |
 | | Tag | Name | Aufgabe, Notiz, Tagebuch |
@@ -490,12 +519,12 @@ Was die App speichert und wie es zusammenhängt. Die technische Umsetzung folgt 
 | | Tagebucheintrag | Titel, Text, Tag, freiwillig Stimmung und Energie | – |
 | | Notiz | Titel, Text, Kategorie, archiviert | – |
 | | Textfassung | Original, neue Fassung, übernommen am | Tagebuch oder Notiz |
-| | Medikament | Name, Art, Dosierung, Notiz, Tage, Uhrzeiten, Beginn, Ende, Pausen | – |
+| | Medikament | Name, Art, Tage, Dosen mit Bezeichnung, Uhrzeit und Dosierung, Notiz, Beginn, Ende, Pausen | – |
 | | Einnahme | geplant für, genommen um, Zustand | Medikament |
 | | Medium | Titel, Notizen, Sterne, Zeitplan, Urheber, Status, Fortschritt | Kategorie |
 | | Kategorie der Bibliothek | Name, Reihenfolge | – |
 | | Fokus-Sitzung | Beginn, Länge, Art, beendet um | Aufgabe, freiwillig |
-| | Liste und Eintrag | Name, Text, Reihenfolge, Häkchen | – |
+| | Liste und Eintrag | Name, Text, Reihenfolge, Häkchen. Entfällt, wenn P7 ein Ja bekommt | – |
 | | Schritte | Tag, Anzahl, Herkunft | – |
 | | Wochenrückblick | Woche, Text | – |
 | **Assistent** | Unterhaltung, Nachricht | Titel, Text, Zeitpunkt, wartet oder gesendet | – |
@@ -504,7 +533,8 @@ Was die App speichert und wie es zusammenhängt. Die technische Umsetzung folgt 
 | | Zustimmung | Bereich, Textfassung, erteilt am, widerrufen am | – |
 | | Verbrauch | Monat, Anzahl, Kosten | – |
 | **Konto** | Person | Name, E-Mail, Zeitzone, Rolle | – |
-| | Einstellungen | Aussehen, Module, Filter, Ruhezeiten | Person |
+| | Einstellungen | Aussehen, Module, Filter, Standardliste, Standardkalender, Timer, Ruhezeiten | Person |
+| | Antworten vom ersten Start | Auswahl | nur dieses Gerät, kein Abgleich, nie an die KI |
 
 **Regeln**
 
@@ -535,10 +565,17 @@ Die letzten beiden Zeilen folgen dem Kalender-Standard
 
 ## 11. Wege durch die App
 
-**A. Erster Start.** Anmelden, danach der Rundgang in fünf Schritten wie in der Vorlage,
-jederzeit überspringbar. Zeitzone, Sprache und 24-Stunden-Format sind schon erkannt. Nach Mitteilungen,
-Kalender und KI wird erst gefragt, wenn du sie zum ersten Mal brauchst.
-*Fertig, wenn du nach einer Minute deinen ersten eigenen Eintrag siehst.*
+**A. Erster Start: gleich,** aufgenommen am iPhone Duo. Zehn kurze Seiten: Begrüßung, Name, zwei Fragen zu dir,
+vier Aussagen zum Wischen, ein Ergebnis, helles oder dunkles Design, ein Beispiel, Rechte, Konto. Danach der
+Rundgang in fünf Schritten, jederzeit überspringbar. Drei Dinge machen wir anders, sonst würde es nicht stimmen:
+
+- Abo-Seite, Abfrage zum Tracking und die persönliche Nachricht des Herstellers entfallen.
+- Deine Antworten bleiben auf dem Gerät. Einige sagen etwas über die Gesundheit.
+- Die Seite mit den Rechten nennt nur, was unsere App dann schon kann. Jedes Recht ist freiwillig.
+
+Zeitzone, Sprache und 24-Stunden-Format sind schon erkannt. Nach der KI wird erst gefragt, wenn du den
+Assistenten zum ersten Mal öffnest.
+*Fertig, wenn du auf jeder Seite weiterkommst, auch ohne Internet und ohne ein einziges Recht zu erlauben.*
 
 **B. Fünf Gedanken auf einmal.** Sprechen, Karten prüfen, eine ändern, eine herausnehmen, eine Frage
 beantworten, genehmigen. Danach steht da, was wirklich gespeichert wurde.
@@ -589,11 +626,12 @@ Gleiche Daten und gleiche Regeln überall. Was ein Gerät nicht kann, sagt die A
 
 | Gerät | Aussehen | Besonders dort | Aufnahme |
 |---|---|---|---|
-| **Mac und Web,** breites Fenster | gleich | Tastatur, Darüberfahren, Ziehen | da |
+| **Mac und Web,** breites Fenster | gleich | Tastatur, Darüberfahren, Ziehen | da, dunkel. Aufgaben, Erinnerungen und Pomodoro fehlen |
 | **Web,** schmales Fenster | gleich | rückt zusammen | offen |
-| **iPhone** | gleich | Daumen, Diktat, Mitteilungen, später Widgets und Siri | offen |
+| **iPhone** | gleich, Leiste unten | Daumen, Diktat, Mitteilungen, später Widgets und Siri | da, hell. Gespräch mit Vorschlägen, Einstellungen und Detailseiten fehlen |
 | **iPad** | gleich | hoch, quer, halbe Fenster, Tastatur, Trackpad. Handschrift in Textfeldern, soweit iPadOS das übernimmt | offen |
-| **iPhone Duo** | zu wie iPhone, auf wie iPad | Falten ohne Verlust | nur simuliert prüfbar, du hast keines genannt |
+| **iPhone Duo,** zugeklappt | gleich, Leiste rechts | Falten ohne Verlust | da, dunkel. „+ Neu“, Formulare und Unterseiten fehlen |
+| **iPhone Duo,** aufgeklappt | gleich, Seitenleiste und zwei Spalten | zwei Apps nebeneinander | quer da, dunkel. Hochkant fehlt |
 
 Die technischen Unterschiede stehen in [04, Abschnitt 3](04_ARCHITEKTUR.md).
 
@@ -672,11 +710,15 @@ Keine davon hält Phase 2 auf. Ohne deine Antwort gilt mein Vorschlag.
 | Nr. | Frage | Mein Vorschlag | Nötig bis |
 |---|---|---|---|
 | **P1** | Welche Zusätze aus Abschnitt 5 willst du nicht? | alle behalten | Phase 5 |
-| **P2** | Wo stehen überfällige Aufgaben? | oben in „Jederzeit“, außer deine Aufnahme zeigt etwas anderes | Phase 5 |
-| **P3** | Sind Erinnerung und Aufgabe dasselbe? | ja, eine Aufgabe mit Mitteilung | Phase 5 |
+| **P2** | Bleiben überfällige Aufgaben auf „Heute“ stehen? Am iPhone ist es so, am frisch eingerichteten Duo nicht. Den Grund zeigt keine Aufnahme | ja, ohne besonderes Zeichen | Phase 5 |
 | **P4** | Was sehen Testpersonen am Anfang? | alles außer Medizin und Tagebuch, weil das heikle Daten anderer Menschen sind | vor der ersten Einladung |
 | **P5** | Dürfen Testpersonen die KI benutzen? | ja, mit eigener Zustimmung und 2 EUR Grenze je Person und Monat | vor der ersten Einladung |
-| **P6** | Wo sitzt die Suche über alles am iPhone? | ein zusätzlicher Knopf oben auf „Leben“ | Phase 6 |
+| **P6** | Wo sitzt die Suche über alles am iPhone? | als weitere Kachel auf „Leben“, so bleibt der Kopf der Seite unverändert | Phase 6 |
+| **P7** | Aufgabenlisten, Projekte und deine heutigen Listen: drei Dinge oder eines? | eines. Eine Aufgabenliste mit Bereich und Notiz ist ein Projekt. Deine heutigen Listen werden Aufgabenlisten | Phase 3 |
+| **P8** | Kommen Listen aus Apple Erinnerungen in die App? | ja, in zwei Schritten. Einmal übernehmen, sobald die iPhone-App steht. Dauerhaft abgleichen in Phase 7, nach dem Kalender | Phase 5 |
+| **P9** | Geht die App auch ohne Konto, wie im Vorbild? | am iPhone ja, dann ohne Abgleich und ohne Assistent. Im Web nein, weil ein Browser lokale Daten löschen darf | Phase 4 |
+
+**P3 ist geklärt:** Erinnerung und Aufgabe sind dasselbe. Das zeigen deine Aufnahmen, siehe Abschnitt 7.4.
 
 Projektentscheidungen wie Hosting, Konten und Kosten stehen in
 [10, Abschnitt 8](10_ROADMAP_UND_ENTSCHEIDUNGEN.md).

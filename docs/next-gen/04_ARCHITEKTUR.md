@@ -34,14 +34,14 @@ nehmen wir die dann stabile Version.
 
 ## 3. Plattformen
 
-Wie die App auf jedem Gerät aussieht, bestimmt seit Phase 1 die Bildschirm-Vorlage. Die Spalte „Oberfläche“
-ist mein Vorschlag und gilt nur dort, wo eine Aufnahme fehlt.
+Wie die App auf jedem Gerät aussieht, bestimmt seit Phase 1 die Bildschirm-Vorlage. Mac, iPhone und iPhone Duo
+sind aufgenommen. Beim iPad ist die Spalte „Oberfläche“ noch mein Vorschlag.
 
 | Plattform | Umsetzung | Oberfläche |
 |---|---|---|
-| **iPhone** | eigene App | eine Spalte, Bedienung mit dem Daumen, Erfassen immer erreichbar |
-| **iPhone Duo zugeklappt** | dieselbe App | wie iPhone, etwas breiter und deutlich niedriger |
-| **iPhone Duo aufgeklappt** | dieselbe App | zwei bis drei Spalten: Navigation, Liste, Detail oder Assistent |
+| **iPhone** | eigene App | eine Spalte, Leiste unten mit „+“ in der Mitte |
+| **iPhone Duo zugeklappt** | dieselbe App | eine Spalte, die Leiste steht senkrecht am rechten Rand |
+| **iPhone Duo aufgeklappt** | dieselbe App | Seitenleiste wie am Mac, Inhalt in zwei Spalten, die Knöpfe der Seite am rechten Rand |
 | **iPad** | dieselbe App | Seitenleiste, Spalten, Tastatur, Trackpad, Größenänderung |
 | **Web** | gleiche Codebasis, im Browser oder als Web-App installiert | eigene Desktop-Oberfläche ab etwa 1100 Punkten Breite, sonst wie iPad oder iPhone |
 | **Mac** | Web-App im Dock, später Mac-Hülle | Desktop-Oberfläche mit Tastenkürzeln und Kontextmenüs |
@@ -70,14 +70,17 @@ Von Apple bestätigt **[G]**: außen 1398 × 2034 Pixel bei 460 ppi, innen 1878 
 zugeklappt 84,1 × 117,8 mm, aufgeklappt 164,6 × 117,8 mm. Innen laufen zwei Apps oder zwei Fenster
 derselben App nebeneinander.
 
-Punktgrößen nennt Apple nicht. Aus den Pixeln gerechnet, bei dreifacher Auflösung **[A]**:
+Punktgrößen nennt Apple nicht. Sie ergeben sich aus deinen Bildschirmvideos, bei dreifacher Auflösung:
 
 | Zustand | Breite × Höhe in Punkten | Oberfläche |
 |---|---|---|
-| zugeklappt | 466 × 678 | eine Spalte |
-| aufgeklappt, halbes Fenster | rund 445 × 626 | eine Spalte, wie zugeklappt |
-| aufgeklappt hochkant | 626 × 890 | eine breite Spalte, Detail als seitliche Fläche |
-| aufgeklappt quer | 890 × 626 | zwei bis drei Spalten |
+| zugeklappt | 466 × 678 **[G]** | eine Spalte, Leiste rechts |
+| aufgeklappt quer | 951 × 669 **[G]** | Seitenleiste, zwei Spalten |
+| aufgeklappt hochkant | 669 × 951, gedreht **[A]** | **offen,** keine Aufnahme |
+| aufgeklappt, halbes Fenster | rund 470 × 669 **[A]** | wie zugeklappt **[V]** |
+
+Innen hat das Video 2854 × 2008 Pixel, das Display nur 2670 × 1878. Offenbar zeichnet iOS größer und verkleinert
+dann **[A]**. Meine frühere Rechnung aus den Display-Pixeln ergab deshalb zu kleine Werte.
 
 **Was beim Falten nicht passieren darf, und wie wir es verhindern [V]:**
 
@@ -90,9 +93,8 @@ Punktgrößen nennt Apple nicht. Aus den Pixeln gerechnet, bei dreifacher Auflö
 | Fenster passt nicht | Eingabefenster wird breit zur Seitenfläche, schmal wieder zum unteren Blatt |
 
 **Ehrliche Grenze:** Die App reagiert auf die neue Fenstergröße. Sie erkennt nicht das Scharnier. In
-meiner Umgebung kann ich nur Fenstergrößen simulieren. Echtes Falten lässt sich nur auf einem echten
-Gerät oder in Apples Simulator prüfen. Du hast kein iPhone Duo genannt, also bleibt der Simulator auf deinem
-Mac. Dafür braucht es Xcode 27.1 **[I]**.
+meiner Umgebung kann ich nur Fenstergrößen simulieren. Echtes Falten prüfen wir auf dem iPhone Duo, von dem
+deine Aufnahmen stammen. Zusätzlich hilft Apples Simulator auf deinem Mac, dafür braucht es Xcode 27.1 **[I]**.
 
 ### 3.3 Was auf welcher Plattform geht
 
@@ -107,6 +109,19 @@ Mac. Dafür braucht es Xcode 27.1 **[I]**.
 | Offline lesen und schreiben | ja | ja | im Browser weniger sicher, siehe Abschnitt 5 |
 
 Nichts davon ist heute gebaut. Geplant ist es für Phase 7.
+
+### 3.4 Symbole und Glas
+
+| | iPhone, iPad, iPhone Duo | Web und Mac |
+|---|---|---|
+| **Symbole** | Apples eigene, SF Symbols, mit dem Baustein `expo-symbols` **[G]** | freie Sammlungen und eigene Zeichen, siehe [08, Abschnitt 5](08_DESIGN_UND_BRAND.md) |
+| **Glasflächen** | iOS zeichnet sie selbst, mit dem Baustein `expo-glass-effect`, ab iOS 26 **[G]** | nachgezeichnet mit festen Werten. Ebenso auf Geräten vor iOS 26 |
+
+- **Warum zwei Sammlungen?** Apple gibt seine Symbole nur für Apps auf dem Apple-System frei, für das sie
+  gemacht sind. In App-Symbolen und Logos sind sie verboten **[G]**. `expo-symbols` nimmt im Web Zeichen von
+  Google. Die sehen anders aus, darum bleiben wir dort bei der freien Sammlung.
+- **Vor dem Glas prüft die App, ob das Gerät es kann.** Expo warnt, dass einzelne Testfassungen von iOS 26 sonst
+  abstürzen können **[G]**.
 
 ## 4. Aufbau
 
@@ -245,12 +260,14 @@ Monat.
 
 ## 10. Was ich nicht klären konnte
 
-- Offizielle Punktgrößen des iPhone Duo. Apple veröffentlicht nur Pixel.
+- Offizielle Punktgrößen des iPhone Duo. Apple veröffentlicht nur Pixel. Die Werte oben stammen aus deinen
+  Videos, hochkant und halbes Fenster sind abgeleitet.
 - Ob Expo mehrere Fenster derselben App auf iPad und Duo voll unterstützt. Dafür fand ich keine
   Dokumentation.
 - Ob RxDB mit Supabase auf dem iPhone in jeder Lage hält. Die Dokumentation nennt für den
   Supabase-Baustein Browser und Node.js. Genau das prüft der Versuch.
-- Seiten von Expo und Apple Developer sind aus meiner Umgebung nur über den Suchindex lesbar.
+- Seiten von Apple Developer sind aus meiner Umgebung nur über den Suchindex lesbar. Die Expo-Dokumentation
+  lese ich in ihrer Quelle auf GitHub.
 
 ## 11. Quellen
 
@@ -258,6 +275,10 @@ Versionen: npm-Registry und veröffentlichte Pakete ·
 [Expo-Kompatibilität](https://github.com/expo/expo/blob/main/packages/%40expo/sdk-compatibility/src/sdk-compatibility.json) ·
 [Expo SDK 58](https://expo.dev/changelog/sdk-58) ·
 [Expo und iPhone Duo](https://expo.dev/blog/supporting-iphone-duo) ·
+[expo-symbols](https://docs.expo.dev/versions/latest/sdk/symbols/),
+[expo-glass-effect](https://docs.expo.dev/versions/latest/sdk/glass-effect/),
+[expo-calendar](https://docs.expo.dev/versions/latest/sdk/calendar/) ·
+[Apple: Lizenz für Xcode und SDKs, Abschnitt 2.10](https://www.apple.com/legal/sla/docs/xcode.pdf) ·
 [Apple: iPhone Duo](https://www.apple.com/de/iphone-duo/specs/),
 [Vorstellung](https://www.apple.com/newsroom/2026/09/apple-unveils-iphone-duo/) ·
 [Apple: Web-Apps am Mac](https://support.apple.com/de-de/104996) ·

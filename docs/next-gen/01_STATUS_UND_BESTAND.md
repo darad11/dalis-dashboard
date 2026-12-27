@@ -79,7 +79,7 @@ neuen App darf eine offene Aufgabe nie unsichtbar werden.
 | Matrix (to do, up next, waiting, ideas) | **verbessern** | wird zu Status und Filter am gemeinsamen Aufgabenbestand |
 | Wochenboard | **verbessern** | wird zur Wochenansicht derselben Aufgaben, keine eigene Datenhaltung |
 | Kalender mit Uhrzeiten und farbigen Kalendern | **verbessern** | Idee gut, es fehlen Tages- und Wochenraster, Wiederholungen, echte Kalenderanbindung |
-| Eigene Listen | **verbessern** | als einfache Listen erhalten |
+| Eigene Listen | **verbessern** | bleiben erhalten. Vorschlag: als Aufgabenlisten, siehe [09, Abschnitt 17](09_PRODUKTSPEZIFIKATION.md) |
 | Weekly Review | **verbessern** | als Rückblick mit echten Zahlen |
 | Home | **neu bauen** als Today | gute Vorarbeit, aber keine gemeinsame Zeitleiste |
 | Tagesziele | **neu bauen** | gehen in Aufgaben auf |

@@ -1,7 +1,7 @@
 # 10 · Fahrplan und offene Entscheidungen
 
 **Stand:** 27. Dezember 2026, Phase 1. Ein Vorschlag. Jede Phase startet erst mit deiner Freigabe.
-**[I]** heißt: offizielle Seite, über den Suchindex gelesen.
+**[I]** heißt: offizielle Seite, über den Suchindex gelesen. **[G]** heißt: selbst geprüft.
 
 ## 1. So arbeiten wir
 
@@ -23,7 +23,7 @@ Tempo hängt an deinen Freigaben und am Versuch in Phase 3.
 |---|---|---|---|
 | **0** Research | Bestand, Vergleich, Technikvorschlag | – | 0, **fertig** |
 | **1** Produkt | die [Produktspezifikation](09_PRODUKTSPEZIFIKATION.md) und die private Bildschirm-Vorlage | – | 0, **fertig, wartet auf deine Freigabe** |
-| **2** Vorschau | eine klickbare Vorschau mit erfundenen Daten, für Mac, iPhone und iPad | Aufnahmen, Freigabe, privates Repository | 0 |
+| **2** Vorschau | eine klickbare Vorschau mit erfundenen Daten, für Mac, iPhone und iPhone Duo, danach iPad | Freigabe, privates Repository. Fürs iPad noch Aufnahmen | 0 |
 | **3** Technik | Bauplan und ein erprobter Abgleich auf deinen Geräten | Freigabe, dazu ein eigenes Ja für den Versuch | 0 |
 | **4** Fundament | eine leere, aber echte App auf iPhone und im Web, mit Anmeldung und Abgleich | Freigabe | 0 |
 | **5** Kern | die benutzbare App: Heute, Aufgaben, Kalender, Erinnerungen, Assistent. Danach testen Freunde | Freigabe je Abschnitt, OpenAI-Konto | KI-Tests, wenige USD. Vor der Probewoche Apple, 99 USD im Jahr |
@@ -46,13 +46,14 @@ Diese Phase wird kürzer als geplant. Richtungen für Farbe, Schrift und Icon en
 vorgibt.
 
 1. Privates Repository anlegen. Vorlage, Aufnahmen und Messwerte ziehen dorthin um.
-2. Deine Aufnahmen ausmessen und die Vorlage damit vervollständigen.
-3. Alle bekannten Bildschirme klickbar nachbauen, für Mac, iPhone und iPad, mit erfundenen Daten.
+2. Alle bekannten Bildschirme klickbar nachbauen, für Mac, iPhone und iPhone Duo, mit erfundenen Daten. Die
+   Vorlage dafür ist ausgemessen.
+3. Weitere Aufnahmen ausmessen, sobald sie da sind, und die Ansichten ergänzen. Das iPad kommt so dazu.
 4. Die Zusätze aus [09, Abschnitt 5](09_PRODUKTSPEZIFIKATION.md) als Bild zeigen, bevor sie gebaut werden.
 
 Die Vorschau ist noch nicht die App: Sie speichert nichts und kennt keine KI. Farben, Maße, Symbole und Texte
 werden aber unverändert übernommen.
-**Abgenommen,** wenn du sie auf Mac, iPhone und iPad durchgeklickt hast und sagst, dass es passt.
+**Abgenommen,** wenn du sie auf Mac, iPhone, iPhone Duo und iPad durchgeklickt hast und sagst, dass es passt.
 
 ### Phase 3: Technische Spezifikation
 
@@ -126,7 +127,7 @@ Tastenkürzel aus jeder App. Jede Funktion ist einzeln verzichtbar. Einfache Mit
 | **Abläufe** | alle 16 Abläufe aus Abschnitt 26 deines Auftrags | automatisch im Browser, am iPhone mit Checkliste |
 | **Gleich wie die Vorlage** | jeder bekannte Bildschirm, Stelle für Stelle | automatischer Bildvergleich, Grenzen in [09, Abschnitt 15](09_PRODUKTSPEZIFIKATION.md) |
 | **Geräte** | Web, Mac, iPhone, iPad, Duo zu und auf | Fenstergrößen automatisch, echte Geräte durch dich |
-| **Duo** | zu, offen hochkant, offen quer. Mit Tastatur, offenem Eingabeblatt, langen Titeln, großer Schrift. Falten beim Schreiben und im Chat | simuliert bei jeder Änderung, dazu Apples Simulator auf deinem Mac |
+| **Duo** | zu, offen hochkant, offen quer. Mit Tastatur, offenem Eingabeblatt, langen Titeln, großer Schrift. Falten beim Schreiben und im Chat | simuliert bei jeder Änderung. Echtes Falten auf dem iPhone Duo durch dich, dazu Apples Simulator auf deinem Mac |
 | **Aussehen** | dunkel, hell, große Schrift, lange Titel, viele Einträge | Bilder, die wir gemeinsam ansehen |
 | **KI** | 60 Beispiele, dazu Kosten und Wartezeit | vor dem Start und bei jedem Modellwechsel |
 
@@ -171,40 +172,44 @@ Quellen, abgerufen am 27.12.2026: Apple zu
 
 ## 7. Aufnahmen, die noch fehlen
 
-Was nicht aufgenommen ist, wird nicht erfunden. **Mein Vorschlag: zuerst die Aufnahmen, dann Phase 2.** Die
-Seite „Aufgaben“ und jede Handy-Ansicht fehlen noch ganz. Navigation, Formulare und die hellen Farben sind das
-Fundament. Kommen sie erst später dazu, wird ein Teil zweimal gebaut.
+Was nicht aufgenommen ist, wird nicht erfunden. **Deine Videos vom iPhone und vom iPhone Duo haben die größte
+Lücke geschlossen.** Phase 2 kann damit beginnen, den Rest kannst du nachreichen.
+
+| Schon da | Umfang |
+|---|---|
+| **Mac,** dunkel | Hauptseiten, Kalender und Module. Es fehlen drei Seiten, siehe unten |
+| **iPhone,** hell | Heute, Aufgaben, Assistent, Leben, alle Module, Kalender, Erinnerungen, „+ Neu“, zwei Formulare |
+| **iPhone Duo zugeklappt,** dunkel | der ganze erste Start, die Hauptseiten, die Tastatur, ein einfaches Gespräch |
+| **iPhone Duo aufgeklappt,** quer, dunkel | alle Seiten und die übrigen Formulare |
+
+### Was noch fehlt, das Wichtigste zuerst
+
+| Nr. | Gerät | Was | Warum |
+|---|---|---|---|
+| 1 | **iPhone** | ein Gespräch mit Vorschlägen: dein Satz, die Karten, „Genehmigen“ | das Herz der App |
+| 2 | **iPad,** quer und hoch | Heute, Aufgaben, Gespräch, Leben, Kalender, ein Formular | bisher keine einzige Ansicht |
+| 3 | **iPhone** | Einstellungen mit jeder Unterseite, dazu „Entdecken“ | nie geöffnet. Klärt wohl auch, wann Überfälliges auf „Heute“ steht |
+| 4 | **iPhone** | gefüllte Listen und je eine Detailseite: Gewohnheit, Ziel, Notiz, Medikament, Buch | bisher fast nur leer gesehen |
+| 5 | **Mac** | Aufgaben, Erinnerungen, Pomodoro. Ist etwas gesperrt, lässt du es weg | am Handy bekannt, am Mac nicht |
+| 6 | **Mac** | dieselben Hauptseiten in hell, dazu ein schmales Fenster | zeigt, wie der Mac zusammenrückt |
+| 7 | **Duo zugeklappt** | „+ Neu“, ein Formular, eine Unterseite | vermutlich ableitbar, aber nicht gesehen |
+| 8 | **Duo aufgeklappt** | hochkant gehalten | nicht ableitbar |
+
+**Dazu zwei kurze Videos:** einen Eintrag abhaken · auf „Heute“ einen Satz eingeben und genehmigen.
+
+**Später genügt:** Menü „⋯“ im Kalender, Tippen auf einen Tag, die Knöpfe im Editor, Auswahlmenüs für Uhrzeit,
+Dosierung und Dauer, Verlauf einer Gewohnheit, Liste der Gespräche, Diktat, Rundgang am Handy, Anmeldung per
+E-Mail, Tastaturkurzbefehle, Widgets, das iPhone quer und das Duo beim Falten.
 
 ### So gelingen sie
 
-1. **Screenshots statt langer Videos.** Ein Video speichert Farben gröber und wird schnell groß. Dein Video vom
-   27. Dezember dauert 10 Sekunden und hat 19 MB **[G]**.
-2. **Als PDF schicken,** je eines für iPhone, iPad und Mac. Einzeln geschickte Bilder kamen verkleinert an, im
-   PDF blieben sie in voller Größe **[G]**. Bilder von iPhone und iPad per AirDrop an den Mac, dort im Finder
-   alle auswählen, Rechtsklick, Schnellaktionen, „PDF erstellen“.
+1. **Bildschirmvideos sind gut,** deine letzten waren sehr brauchbar. Langsam tippen und auf jeder Seite etwa
+   zwei Sekunden warten.
+2. **Bilder als PDF schicken.** Einzeln geschickte Bilder kamen verkleinert an, im PDF blieben sie in voller
+   Größe **[G]**.
 3. **Vorher einstellen:** normale Schriftgröße und einen Fokus, damit keine privaten Mitteilungen im Bild sind.
 4. **Nur Testeinträge** zeigen, nichts Privates.
-5. **Nichts kaufen.** Was hinter einem Schloss liegt, lässt du weg. Pomodoro zeichne ich dann aus den
-   vorhandenen Bausteinen, und du siehst es vorher als Bild.
-6. **Lange Seiten** in zwei Bildern, oben und nach unten gescrollt.
-
-### Die Liste
-
-| Gerät | Design | Was |
-|---|---|---|
-| **iPhone** | dunkel | Heute, einmal auch mit offener Tastatur · Aufgaben · Assistent, Startseite und ein Gespräch mit Vorschlägen · Leben und jede Kachel einmal geöffnet · „+ Neu“ und jedes Formular · je eine Detailseite von Gewohnheit, Ziel, Notiz, Medikament und Buch · Einstellungen · „Entdecken“ |
-| **iPhone** | hell | Heute, Aufgaben, Assistent, Leben, Kalender, ein Formular |
-| **iPad,** quer | dunkel | Heute, Aufgaben, Assistent, Leben, Kalender, ein Formular, eine Detailseite |
-| **iPad,** hoch | dunkel | Heute, Aufgaben, Leben, Kalender |
-| **Mac** | dunkel | Aufgaben · Erinnerungen · Formulare für Termin, Erinnerung, Notiz, Medikament und Ziel · Detailseite von Ziel und Notiz · Bibliothek mit Einträgen · Einstellungen · „Entdecken“ · Tastaturkurzbefehle |
-| **Mac** | hell | Heute, Aufgaben, Assistent, Leben, Kalender, ein Formular |
-| **Mac,** schmales Fenster | dunkel | Heute, Leben |
-
-**Dazu vier kurze Videos am iPhone,** je etwa 10 Sekunden: zwischen den vier Hauptseiten wechseln · „+ Neu“ und
-ein Formular öffnen und schließen · einen Eintrag abhaken · auf „Heute“ einen Satz eingeben und genehmigen.
-
-**Wenn die Zeit knapp ist:** iPhone dunkel und Mac dunkel zuerst, der Rest kann nachkommen. Leere Ansichten,
-„⋯“-Menüs, Verläufe und Widgets genügen später.
+5. **Nichts kaufen.** Was hinter einem Schloss liegt, lässt du weg.
 
 ## 8. Entscheidungen
 
@@ -213,7 +218,7 @@ ein Formular öffnen und schließen · einen Eintrag abhaken · auf „Heute“ 
 | Nr. | Frage | Antwort |
 |---|---|---|
 | **E1** | Nur für dich, oder auch für andere? | zuerst für dich, danach testen Freunde und Bekannte |
-| **E2** | Welche Geräte? | iPhone, iPad, Mac mit Xcode. iPhone Duo nur im Simulator |
+| **E2** | Welche Geräte? | iPhone, iPad, Mac mit Xcode. Dazu ein iPhone Duo, von dort stammen zwei deiner Aufnahmen |
 | **E3** | Dokumente „Neue Engineering Standards“ und „Neue Migration Roadmap“ | kennst du nicht. Es gelten die Regeln aus deinem Auftrag, der Punkt ist geschlossen |
 | **E5** | Name, Icon, Designrichtung | genau wie die Vorlage. Vorerst Name, Logo und App-Symbol von Dali's Dashboard, Titelschrift aus meinem Entwurf |
 
@@ -230,7 +235,7 @@ ein Formular öffnen und schließen · einen Eintrag abhaken · auf „Heute“ 
 | **E4** | Welche Module zuerst nach dem Kern? | Gewohnheiten, Ziele, Medizin | vor Phase 6 |
 | **E6** | Eigenes Testprojekt bei Supabase anlegen? | ja, kostenlos | vor dem Versuch in Phase 3 |
 | **D1** | Wo läuft die Web-App? | Vercel, kostenlos für private Nutzung | vor Phase 4 |
-| **D7** | Wie meldest du dich an? | Link oder sechsstelliger Code per E-Mail | vor Phase 4 |
+| **D7** | Wie meldest du dich an? Das Vorbild bietet Apple, Google, E-Mail und „Jetzt nicht“ | zuerst Code oder Link per E-Mail. Apple und Google später, denn die Anmeldung mit Apple braucht das Apple Developer Program **[I]** | vor Phase 4, Apple und Google vor 5.9 |
 | **E8** | KI: eigenes OpenAI-Konto und Obergrenze | 10 EUR im Monat für dich, 2 EUR je Testperson | vor 5.6 |
 | **E9** | Apple Developer Program, 99 USD im Jahr | ja, sobald die App dauerhaft aufs iPhone soll. Ohne läuft sie je Installation 7 Tage | vor 5.8 |
 | **E12** | Wo liegen die Daten der Testpersonen? | im zweiten Supabase-Projekt, nicht neben deinen. Automatische Tests bekommen dann eine eigene Wegwerf-Datenbank | in Phase 3 |
@@ -239,7 +244,15 @@ ein Formular öffnen und schließen · einen Eintrag abhaken · auf „Heute“ 
 | **E11** | Supabase Pro mit täglicher Sicherung | ja, 25 USD im Monat | vor Phase 8 |
 | **D8** bis **D11** | alte Kalendereinträge, Listen, Maße, Fokus-Verlauf | siehe [07, Abschnitt 10](07_DATENMIGRATION.md) | vor Phase 8 |
 
-Reine Produktfragen **P1** bis **P6** stehen in [09, Abschnitt 17](09_PRODUKTSPEZIFIKATION.md).
+**Zu D7, zwei Regeln:** Bietet eine App im App Store Google an, braucht sie zusätzlich eine gleichwertige
+Anmeldung, die wenig Daten sammelt. Die von Apple erfüllt das **[I]**. Im Web verlangt die Apple-Anmeldung
+alle sechs Monate einen neuen Schlüssel **[I]**. Quellen, abgerufen am 27.12.2026: Apple zu den
+[Mitgliedschaften](https://developer.apple.com/support/compare-memberships/) und zur
+[Regel 4.8](https://developer.apple.com/app-store/review/guidelines/), Supabase zur
+[Anmeldung mit Apple](https://supabase.com/docs/guides/auth/social-login/auth-apple).
+
+Reine Produktfragen, **P1** bis **P9** ohne das geklärte P3, stehen in
+[09, Abschnitt 17](09_PRODUKTSPEZIFIKATION.md).
 
 ### Durch deinen Auftrag schon beantwortet
 
@@ -277,7 +290,7 @@ Alle anderen gelten weiter, allen voran: parallel bauen, feste Kennungen, Backup
 | Risiko | Was wir dagegen tun |
 |---|---|
 | **Zu viel auf einmal.** Elf Module und fünf Plattformen | der Kern zuerst, danach Modul für Modul. Nach 5.8 ist die App auch ohne den Rest brauchbar |
-| **Fehlende Ansichten,** vor allem iPhone und iPad | zuerst die Aufnahmen aus Abschnitt 7, dann Phase 2. Was danach noch fehlt, bleibt offen |
+| **Fehlende Ansichten,** vor allem das iPad und Gespräche am Handy | Liste in Abschnitt 7. Was fehlt, bleibt offen und wird nicht erfunden |
 | **Zu nah am Vorbild für eine Veröffentlichung** | privates Repository, kleiner Testkreis, vor dem App Store eine eigene Fassung |
 | **Der Abgleich** verliert oder verdoppelt Einträge | Versuch vor dem Bau, Papierkorb, sichtbarer Stand |
 | **Falsche KI-Vorschläge** zerstören Vertrauen | Genehmigung vor dem Speichern, Prüfung im Code, Testreihe |

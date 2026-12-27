@@ -19,12 +19,19 @@ in diesem öffentlichen Repository.
 | Teil | Stand |
 |---|---|
 | **Web-App am Mac, dunkel** | vermessen: 12 Bildschirme, 13 Bausteine, dazu Farben, Schriftgrößen, Rundungen, Schatten, Symbole |
-| **Gegenprobe** | sechs Bildschirme aus den Werten nachgezeichnet und automatisch mit deinen Aufnahmen verglichen |
-| **iPhone, iPad, helles Design, mehrere Seiten** | fehlen noch, siehe [10, Abschnitt 7](10_ROADMAP_UND_ENTSCHEIDUNGEN.md) |
+| **iPhone, hell** | vermessen: die vier Hauptseiten, alle Module, „+ Neu“, zwei Formulare, die Bewegungen |
+| **iPhone Duo, dunkel** | vermessen: erster Start, Hauptseiten zugeklappt, alle Seiten und Formulare quer aufgeklappt |
+| **Gegenprobe** | 20 Bildschirme aus den Werten nachgezeichnet und automatisch mit deinen Aufnahmen verglichen |
+| **iPad, Gespräch mit Vorschlägen am Handy, Einstellungen, Detailseiten** | fehlen noch, siehe [10, Abschnitt 7](10_ROADMAP_UND_ENTSCHEIDUNGEN.md) |
 
-**Ergebnis der Gegenprobe:** 435 Text- und Symbolstellen, im Mittel 0,5 Punkte daneben, 98 % höchstens
-1 Punkt. 27 Flächenfarben, 26 davon höchstens 3 von 255 Stufen daneben, eine 6. Das ist ein Bildvergleich,
-kein Test einer fertigen App.
+**Ergebnis der Gegenprobe**
+
+| | Bildschirme | Text- und Symbolstellen | im Mittel daneben | höchstens 1 Punkt | Flächenfarben, Abstand in Stufen von 255 |
+|---|---|---|---|---|---|
+| **Mac** | 6 | 435 | 0,5 Punkte | 98 % | 26 von 27 höchstens 3, eine 6 |
+| **iPhone und Duo** | 14 | 431 | 0,4 Punkte | 99 % | 79 von 85 höchstens 3, die größte 9 an einer dünnen Linie |
+
+Das ist ein Bildvergleich, kein Test einer fertigen App.
 
 ## 3. Schrift
 
@@ -59,9 +66,10 @@ Damit „sukzessive anpassen“ wirklich einfach bleibt, steht jedes dieser Ding
 | Texte | eine Datei je Sprache |
 | Symbole | eine Sammlung mit festen Namen |
 
-**Symbole** kommen aus zwei frei nutzbaren Sammlungen, [Tabler](https://github.com/tabler/tabler-icons) mit
-MIT-Lizenz und [Lucide](https://github.com/lucide-icons/lucide) mit ISC-Lizenz. Etwa zehn zeichne ich selbst,
-weil keine Sammlung sie passend hat.
+**Symbole** im Web kommen aus zwei frei nutzbaren Sammlungen, [Tabler](https://github.com/tabler/tabler-icons)
+mit MIT-Lizenz und [Lucide](https://github.com/lucide-icons/lucide) mit ISC-Lizenz. Etwa zehn zeichne ich
+selbst, weil keine Sammlung sie passend hat. Die iPhone-App nimmt Apples eigene Symbole, so wie das Vorbild.
+Warum das im Web nicht geht, steht in [04, Abschnitt 3](04_ARCHITEKTUR.md).
 
 ## 6. Lesbarkeit und Bedienhilfen
 
@@ -77,15 +85,17 @@ weil keine Sammlung sie passend hat.
 
 ## 7. Fensterbreiten
 
-Für schmale Fenster, iPhone und iPad fehlen Aufnahmen. Diese Stufen sind mein technischer Vorschlag und
-gelten nur, bis sie da sind:
+Die App richtet sich nach Breite und Höhe des Fensters und nach den Rändern, die das Gerät freihält. Nie nach
+dem Gerätenamen. Vier Aufbauten sind durch deine Aufnahmen bekannt. Der Rest ist mein Vorschlag, bis Aufnahmen
+da sind.
 
-| Breite in Punkten | Beispiel | Aufbau |
-|---|---|---|
-| bis 600 | iPhone, Duo zugeklappt, halbes Duo-Fenster | eine Spalte, Leiste unten |
-| 600 bis 840 | Duo hochkant offen, iPad im Teilfenster | schmale Leiste links, eine breite Spalte |
-| 840 bis 1100 | Duo quer offen, großes iPad hochkant | schmale Leiste, zwei Spalten |
-| ab 1100 | iPad quer, Mac, Web | wie die Vorlage |
+| Fenster in Punkten | Beispiel | Aufbau | Grundlage |
+|---|---|---|---|
+| bis 600 breit, deutlich höher als breit | iPhone | eine Spalte, Leiste unten | Vorlage |
+| bis 600 breit, niedrig | Duo zugeklappt, halbes Duo-Fenster | eine Spalte, Leiste senkrecht rechts | Vorlage, halbes Fenster Vorschlag |
+| 600 bis 900 | Duo hochkant offen, iPad hochkant oder im Teilfenster | Seitenleiste zum Ausklappen, eine breite Spalte | Vorschlag |
+| 900 bis 1100 | Duo quer offen, kleines Browserfenster | Seitenleiste, zwei Spalten. Hält das Gerät rechts einen Streifen für Kamera und Uhrzeit frei, stehen die Knöpfe der Seite dort | Vorlage, Browser Vorschlag |
+| ab 1100 | Mac, Web, iPad quer | Seitenleiste, zwei Spalten, Knöpfe oben | Vorlage, iPad Vorschlag |
 
 Der Wechsel zwischen den Stufen ändert nur die Anordnung, nie den Inhalt.
 
@@ -107,5 +117,6 @@ bleiben unverändert auf dem Branch `concept/visual-prototype`.
 
 ## 9. Was in Phase 2 folgt
 
-Die fehlenden Ansichten vermessen, sobald deine Aufnahmen da sind, und eine **klickbare Vorschau** mit
-erfundenen Daten. Darin gehst du durch alle bekannten Bildschirme und sagst, ob es passt.
+Eine **klickbare Vorschau** mit erfundenen Daten, für Mac, iPhone und iPhone Duo. Darin gehst du durch alle
+bekannten Bildschirme und sagst, ob es passt. Das iPad und die übrigen Ansichten kommen dazu, sobald deine
+Aufnahmen da sind.

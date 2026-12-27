@@ -11,44 +11,49 @@ Repository. Deine eigenen Testeinträge aus den Screenshots sind hier umschriebe
 
 | Zeichen | Quelle | Sicherheit |
 |---|---|---|
-| **[S]** | Deine zwei PDFs mit 43 Seiten der Web-App auf dem Mac, davon 4 doppelt, und drei einzelne Screenshots | hoch, direkt gesehen |
+| **[S]** | Deine zwei PDFs mit 43 Seiten der Web-App auf dem Mac, davon 4 doppelt, fünf einzelne Bilder und vier Videos vom iPhone und vom iPhone Duo | hoch, direkt gesehen |
 | **[I]** | Offizielle Seiten von Alune und App Store, gelesen über den Suchindex | mittel, nicht direkt geöffnet |
 | **[A]** | Annahme oder Schluss | nur als Annahme verwenden |
 
 **Lücke.** Die Alune-Website, die Web-App und der App Store sind aus meiner Arbeitsumgebung nicht
 direkt erreichbar. Den **Reddit-Beitrag konnte ich auf keinem Weg lesen**. Ich verwende dafür nur
-deine Zusammenfassung aus dem Auftrag. Widersprechen sich Quellen, gelten die Screenshots.
+deine Zusammenfassung aus dem Auftrag. Widersprechen sich Quellen, gelten deine Aufnahmen.
 
 ## 2. Aufbau
 
 ```
 Heute          ein Tag, alle Arten von Einträgen zusammen
-Aufgaben       Aufgabenliste, kein Screenshot vorhanden
+Aufgaben       alle Aufgaben, nach Listen gruppiert
 Alune          der KI-Assistent
 Leben          Übersicht mit Kacheln
   Ziele · Gewohnheiten · Tagebuch · Notizen · Kalender
   Erinnerungen, nur als Kachel · Medizin · Bibliothek · Pomodoro
-+ Neu          überall erreichbar, sechs Eintragsarten
++ Neu          überall erreichbar, sechs Eintragsarten, am iPhone fünf
 ```
 
 Vier Hauptpunkte statt zehn, die Module dahinter unter einem Dach. Das ist der wichtigste
 Strukturgedanke und lässt sich auf jede Bildschirmgröße übertragen. **[S]**
 
+**Je Gerät anders angeordnet [S]:** Mac und aufgeklapptes iPhone Duo haben eine Seitenleiste. Das iPhone hat
+eine Leiste unten. Am zugeklappten iPhone Duo steht dieselbe Leiste senkrecht am rechten Rand. Das Bild ist
+dort deutlich niedriger als am iPhone.
+
 ## 3. Module im Einzelnen
 
 | Modul | Gesehen **[S]** | Offen oder schwach |
 |---|---|---|
-| **Heute** | Datum, Begrüßung, Tagesleiste mit heute in der Mitte, vier Filter (Gewohnheiten, Termine, Aufgaben, Medizin), zwei Spalten „mit Uhrzeit“ und „jederzeit“, Erledigt einklappbar, Eingabeleiste mit Mikrofon | die Filter sind unbeschriftet; der Unterschied der Spalten erklärt sich nicht von selbst |
-| **Aufgaben** | nur indirekt: Titel, Tag, Uhrzeit, Wiederholung, Ausrufezeichen | Seite nicht abgebildet; dieselbe Sache heißt einmal Aufgabe und einmal Erinnerung |
-| **Kalender** | Monatsraster ab Montag, farbige Einträge je Tag, daneben der gewählte Tag, dieselben vier Filter | keine Tages- oder Wochenansicht sichtbar |
+| **Heute** | Datum, Begrüßung, Tagesleiste mit heute in der Mitte, vier Filter (Gewohnheiten, Termine, Aufgaben, Medizin), zwei Spalten „mit Uhrzeit“ und „jederzeit“, am iPhone eine einzige Liste, Erledigt einklappbar, Eingabeleiste mit Mikrofon | die Filter sind unbeschriftet; der Unterschied der Spalten erklärt sich nicht von selbst |
+| **Aufgaben** | nach Listen gruppiert, jede mit Farbe, Anzahl und eigenem „+“, zuklappbar; Tag, Uhrzeit, Wiederholung, drei Prioritäten, Link, Notiz, Alarm; Erledigtes am Ende | dieselbe Sache heißt einmal Aufgabe und einmal Erinnerung; Überfälliges wird nicht hervorgehoben |
+| **Erinnerungen** | vier Kacheln Heute, Geplant, Alle, Erledigt; darunter dieselben Listen wie bei den Aufgaben | zwei Seiten für denselben Bestand; die Kachel „Heute“ zählt Überfälliges nicht mit |
+| **Kalender** | Monatsraster ab Montag, farbige Einträge je Tag, am Mac daneben der gewählte Tag, dieselben vier Filter; Kalender und Farbe je Termin | keine Tages- oder Wochenansicht sichtbar |
 | **Gewohnheiten** | Heute, Jahreskarte, Alle; Ja/Nein oder Menge; bestimmte Tage, Wochen- oder Monatsziel; Kategorie, Erinnerung, verknüpftes Ziel; Serie, beste Serie, Prozent; Verlauf | keine Pause, kein Enddatum sichtbar |
-| **Ziele** | Kategorie, Prozent, Balken, abhakbare Meilensteine, Filter | kein „nächster Schritt“ |
+| **Ziele** | Kategorie, Frist, Status, Prozent, Balken, abhakbare Meilensteine, Filter | kein „nächster Schritt“ |
 | **Tagebuch** | Titel, Text, Diktat, Rückgängig, Suche, Export als PDF, Markdown, Text, CSV | Stimmung nur im Text erwähnt |
 | **Notizen** | Karten mit Titel, Datum, Vorschau; Suche; Export | keine Verknüpfungen sichtbar |
 | **Medizin** | Medikament oder Supplement, aktive Wochentage, Dosen, Verlauf, Haken in Heute und Kalender | erscheint auch an Tagen vor dem Anlegen |
 | **Bibliothek** | Bücher, Filme, Serien, Spiele und eigene Kategorien, die sich ordnen lassen; Notizen, optionaler Zeitplan, 1 bis 5 Sterne | kein Fortschritt, kein Cover, kein Autor |
-| **Pomodoro** | Kachel mit Schloss | laut Alune kostenpflichtig **[I]**, nicht gesehen |
-| **Einstieg** | Rundgang in fünf Schritten mit Beispielen zum Antippen; Katalog aller Funktionen | – |
+| **Pomodoro** | drei Längen, Ring mit Zeit, Aufgaben auswählen, Dauer und Endton einstellbar | am Mac mit Schloss, laut Alune kostenpflichtig **[I]** |
+| **Einstieg** | elf kurze Seiten: Name, Fragen, Aussehen, Beispiel, Rechte, Abo, Konto; danach ein Rundgang in fünf Schritten; Katalog aller Funktionen | lang; einige Fragen berühren die Gesundheit |
 
 ## 4. Die wichtigsten Abläufe
 
@@ -63,7 +68,7 @@ Strukturgedanke und lässt sich auf jede Bildschirmgröße übertragen. **[S]**
 
 ## 5. Was dein eigener KI-Test gezeigt hat
 
-Das ist der wertvollste Teil der Screenshots. Du hast Alune fünf Dinge in einem Satz genannt.
+Das ist der wertvollste Teil deiner Aufnahmen. Du hast Alune fünf Dinge in einem Satz genannt.
 
 | Beobachtung **[S]** | Folge für unsere App |
 |---|---|
@@ -85,7 +90,7 @@ In Phase 0 war geplant, nur die Prinzipien zu übernehmen. Du möchtest es ander
 |---|---|
 | Aufbau, Reihenfolge, Bedienung, Abläufe | Name der App und des Assistenten |
 | Flächen, Farben, Abstände, Rundungen | Logo und App-Symbol, vorerst die von Dali's Dashboard |
-| Form und Größe der Symbole | die Symboldateien selbst: aus freien Sammlungen, einige gezeichnet |
+| Form und Größe der Symbole | die Symboldateien selbst: im Web aus freien Sammlungen, einige gezeichnet. In der iPhone-App Apples eigene, wie im Vorbild |
 | Zustände: gewählt, erledigt, leer | Schrift der Titel aus dem Entwurf von Phase 0 |
 | kurze, freundliche Beschriftungen, zentral abgelegt | Programmcode, Datenmodell, KI-Anbindung |
 
@@ -94,7 +99,8 @@ Seitenleiste, uneinheitliche Datumsformate, zwei verschiedene Farben für Medizi
 ändern wir es einzeln.
 
 **Fehler, die nicht übernommen werden:** die doppelte Nachricht im Gespräch und die zweite Aufgabe beim
-Nachreichen einer Uhrzeit.
+Nachreichen einer Uhrzeit. Dazu Kleinigkeiten an iPhone und iPhone Duo: Teile, die beim Scrollen springen,
+angeschnittene Knöpfe und nicht übersetzte Texte.
 
 **Grenze.** Für dich und einen kleinen Testkreis ist das der schnellste Weg. Vor einer Veröffentlichung im
 App Store braucht die App ein eigeneres Aussehen und eigene Texte, siehe
@@ -107,8 +113,8 @@ App Store braucht die App ein eigeneres Aussehen und eigene Texte, siehe
 - Apple-Kalender lesen und schreiben. Abgleich mit Apple-Erinnerungen nur in der Bezahlversion.
 - 9,99 USD im Monat oder 49,99 USD im Jahr. Gratis etwa eine Gewohnheit, ein Ziel, zehn
   Schnelleingaben.
-- Seit September 2026 eigene Ansichten für das iPhone Duo. Getippter Text soll das Auf- und
-  Zuklappen überstehen.
+- Seit September 2026 eigene Ansichten für das iPhone Duo, inzwischen auf deinen Aufnahmen gesehen **[S]**.
+  Getippter Text soll das Auf- und Zuklappen überstehen.
 - Widgets und Live Activity zeigen die nächsten zwei Einträge.
 - Alune sagt, seine KI-Anbieter speichern keine Anfragen. Das ist eine **Angabe des Herstellers**.
 
@@ -116,21 +122,21 @@ App Store braucht die App ein eigeneres Aussehen und eigene Texte, siehe
 der KI (28.9.), pünktliche Erinnerungen (14.11.) und Widgets. Das zeigt, wo solche Apps in der Praxis
 Mühe haben. Der Verlauf ist unvollständig.
 
-**Widersprüche:** Laut Website gibt es im Web keine Spracheingabe, die Screenshots zeigen ein
+**Widersprüche:** Laut Website gibt es im Web keine Spracheingabe, deine Aufnahmen zeigen ein
 Mikrofon. Laut Website genehmigt man einzeln, der Screenshot zeigt eine gemeinsame Freigabe.
 
 ## 8. Was ich nicht gesehen habe
 
-Aufgabenseite, Erinnerungen, Pomodoro, Einstellungen, Tastaturkürzel, mehrere Formulare, helles Design und
-alle Ansichten auf iPhone, iPad und iPhone Duo. Das ist seit deiner Entscheidung wichtig: Was fehlt, kann
-ich nicht gleich nachbauen, und erfinden werde ich es nicht. Die Liste der Aufnahmen steht in
-[10, Abschnitt 7](10_ROADMAP_UND_ENTSCHEIDUNGEN.md).
+Das iPad, ein Gespräch mit Vorschlägen am Handy, Einstellungen, den Funktionskatalog, gefüllte Listen und
+Detailseiten am Handy, Aufgaben, Erinnerungen und Pomodoro am Mac, den Mac in hell, Tastaturkürzel und das
+hochkant geöffnete iPhone Duo. Was fehlt, kann ich nicht gleich nachbauen, und erfinden werde ich es nicht.
+Die Liste der Aufnahmen steht in [10, Abschnitt 7](10_ROADMAP_UND_ENTSCHEIDUNGEN.md).
 
 ## 9. Quellen
 
 - Screenshots: `Bildschirmfoto 2026-12-27 um 15.39.46` mit 16 Seiten, `… 15.54.54` mit 27 Seiten und drei
-  einzelne Bilder aus deinem Auftrag. Sie enthalten persönliche Einträge und liegen deshalb **nicht** in
-  diesem öffentlichen Repository.
+  einzelne Bilder aus deinem Auftrag. Dazu zwei Bilder und vier Bildschirmvideos vom iPhone und vom iPhone Duo.
+  Sie enthalten persönliche Einträge und liegen deshalb **nicht** in diesem öffentlichen Repository.
 - Über den Suchindex, 27.12.2026: [App Store US](https://apps.apple.com/us/app/alune-ai-daily-adhd-planner/id6761420047),
   [Alune](https://aluneapp.com/), [Brain Dump](https://aluneapp.com/brain-dump-app),
   [Preise](https://aluneapp.com/fr/pricing), [Vergleich mit Routinery](https://aluneapp.com/ja/alune-vs-routinery),

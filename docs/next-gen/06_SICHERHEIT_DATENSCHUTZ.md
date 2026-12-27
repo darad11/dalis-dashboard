@@ -26,6 +26,9 @@
 
 Steht ein Bereich auf „aus“, wird er weder gesendet noch vom Modell abrufbar gemacht. **[V]**
 
+**Antworten beim ersten Start** zählen zur höchsten Stufe, weil einige etwas über die Gesundheit sagen. Sie
+bleiben auf dem Gerät, werden nicht abgeglichen und gehen nie an die KI. **[V]**
+
 ## 3. Deine 14 Anforderungen
 
 | # | Anforderung | So wird sie gelöst **[V]** | Heute |
@@ -40,7 +43,7 @@ Steht ein Bereich auf „aus“, wird er weder gesendet noch vom Modell abrufbar
 | 8 | verständliche Erklärung | Klartext: was, an wen, wie lange. Dazu „Was wurde gesendet?“ je Anfrage | neu |
 | 9 | Gedächtnis freiwillig | standardmäßig aus | neu |
 | 10 | einsehen, exportieren, löschen | vollständiger Export als Datei, Löschen je Bereich und komplett | Export vom Gerät vorhanden |
-| 11 | sichere Anmeldung | Link oder Code per E-Mail, zweiter Faktor möglich; am iPhone liegt die Sitzung im geschützten Speicher | Passwort oder Link |
+| 11 | sichere Anmeldung | Link oder Code per E-Mail, später auch Apple und Google, zweiter Faktor möglich; am iPhone liegt die Sitzung im geschützten Speicher | Passwort oder Link |
 | 12 | Schutz vor eingeschleusten Befehlen | siehe [05, Abschnitt 10](05_KI_ARCHITEKTUR.md) | neu |
 | 13 | keine ungeprüften KI-Schreibvorgänge | Freigabe je Vorschlag, ausgeführt vom Server | neu |
 | 14 | nachvollziehbare Fehler | Status je Aktion, nichts geht still verloren | teilweise |
@@ -66,6 +69,8 @@ welche Bedingungen dafür gelten.
   mehrere Geräte will, kann das nicht gleichzeitig haben.
 - **Keine „Zero Retention“** bei OpenAI, solange es dafür keinen bestätigten Vertrag gibt.
 - **Kein „DSGVO-konform“** als Werbeaussage. Dafür braucht es mehr als Technik.
+- **Keine übernommenen Versprechen.** Sätze der Vorlage wie „geht auch ohne Konto“ zeigen wir erst, wenn sie bei
+  uns stimmen.
 
 ## 6. Rechtlicher Rahmen, kurz
 
